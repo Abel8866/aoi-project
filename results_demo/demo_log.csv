@@ -1,0 +1,15 @@
+timestamp,board_id,image,verdict,expected,predicted_defects,real_defects,classes,max_confidence,inference_ms,total_ms
+2026-12-09T16:25:12,PCB-001,01PCBA-Hole_13_jpg.rf.4e8cb5a18f33c9de534c48cbc7e75c3f.jpg,FAIL,FAIL,2,2,damged,0.788,70.1,684.5
+2026-12-09T16:25:14,PCB-002,01PCBA-Hole_13_jpg.rf.8a122f3268dd076f2a7ea0127d417267.jpg,FAIL,FAIL,4,4,damged,0.804,80.3,705.7
+2026-12-09T16:25:16,PCB-003,slug_soldering_original_SlugSoldering_0027-jpg_4c94777b-8757-40f3-a17d-405d89bdbdec_jpg.rf.e13b6b0e0044023b66a91a6a677b4bc1.jpg,FAIL,FAIL,2,1,Short_circuit,0.467,75.9,703.8
+2026-12-09T16:25:18,PCB-004,slug_soldering_original_SlugSoldering_0028-jpg_0ba4238c-380a-4824-93e9-b1e03e03cf28_jpg.rf.7d1af2fa12bf414bbe0b8b73c6d2d915.jpg,FAIL,FAIL,2,1,slug,0.677,95.2,720.3
+2026-12-09T16:25:19,PCB-005,slug_soldering_original_SlugSoldering_0028-jpg_be06c8ff-6417-41a7-a181-435ba857bad2_jpg.rf.79b6fb4ad42aa6db4e5b434a3f01ca63.jpg,FAIL,FAIL,2,1,slug,0.653,71.0,688.6
+2026-12-09T16:25:20,PCB-006,slug_soldering_original_SlugSoldering_0030-jpg_ce3f9b09-d04e-48ec-bcd7-2c1d6f973b64_jpg.rf.672739dff3165b5a251ae419dc83aebd.jpg,FAIL,FAIL,3,2,slug,0.459,70.2,695.5
+2026-12-09T16:25:21,PCB-007,soldering_shorted_original_SolderingShorted_0005-jpg_263d37cd-ea9a-40a5-b1a7-babd6c842ccd_jpg.rf.6ca4b7aae2e6ccf8de83a94191d32b55.jpg,FAIL,FAIL,1,1,Short_circuit,0.338,67.1,687.8
+2026-12-09T16:25:24,PCB-008,soldering_shorted_original_SolderingShorted_0135-JPG_5d6a0236-6cd7-4590-864a-41aa2afaa3e9_JPG.rf.b0c7e9420b6fa7b16be780bf050749fa.jpg,FAIL,FAIL,3,1,Short_circuit,0.759,95.7,721.0
+2026-12-09T16:25:26,PCB-009,Spillover_0075_jpg.rf.0a4c51f003b3df368ec7f0df8e38a392.jpg,FAIL,FAIL,6,8,Short_circuit; spillover,0.658,97.1,712.4
+2026-12-09T16:25:27,PCB-010,Spillover_0149_jpg.rf.0d6529eb7925e31e3d730e56eade0263.jpg,FAIL,FAIL,2,4,spillover,0.580,67.1,679.6
+2026-12-09T16:25:29,PCB-011,anne-nygard-6BCgNl-UY6A-unsplash.jpg,PASS,PASS,0,0,,0.000,95.0,923.7
+2026-12-09T16:25:49,PCB-012,istockphoto-174895704-1024x1024.jpg,FAIL,PASS,2,0,miss_welding,0.694,57.3,708.4
+2026-12-09T16:26:10,PCB-013,michael-dziedzic-aQYgUYwnCsM-unsplash.jpg,PASS,PASS,0,0,,0.000,104.1,871.1
+2026-12-09T16:26:14,PCB-014,vishnu-mohanan-pfR18JNEMv8-unsplash.jpg,PASS,PASS,0,0,,0.000,82.6,820.9
