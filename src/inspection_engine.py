@@ -14,13 +14,14 @@ LOG_PATH = RESULT_DIRECTORY / "inspection_log.csv"
 
 CONFIDENCE_THRESHOLD = 0.40
 
-# Replace these with the exact defect names printed by check_model.py.
-# The spelling and capitalisation must match model.names.
 DEFECT_CLASSES = {
-    "missing_component",
-    "misalignment",
-    "polarity_inversion",
-    "solder_bridge",
+    "Short_circuit",
+    "damged",
+    "lack_of_part",
+    "miss_welding",
+    "redundant",
+    "slug",
+    "spillover",
 }
 
 def initialise_log():
