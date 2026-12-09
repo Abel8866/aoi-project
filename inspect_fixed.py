@@ -14,7 +14,7 @@ OUT = ROOT / "results_fixed"
 LOG = OUT / "inspection_log.csv"
 
 CONF = 0.25          # minimum confidence to count a detection
-MAX_IMAGES = 30      # how many test images to inspect
+MAX_IMAGES = 119      # how many test images to inspect
 
 
 def truth_count(img_path):

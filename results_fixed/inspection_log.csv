@@ -1,31 +1,120 @@
 timestamp,board_id,image,verdict,predicted_defects,real_defects,detected_classes,max_confidence,inference_ms,verdict_correct
-2026-12-09T15:12:22,PCB-001,01PCBA-Hole_13_jpg.rf.4e8cb5a18f33c9de534c48cbc7e75c3f.jpg,FAIL,2,2,damged; damged,0.788,279.9,True
-2026-12-09T15:12:22,PCB-002,01PCBA-Hole_13_jpg.rf.8a122f3268dd076f2a7ea0127d417267.jpg,FAIL,4,4,damged; damged; damged; damged,0.804,156.3,True
-2026-12-09T15:12:23,PCB-003,01PCBA-Hole_14_jpg.rf.075c91039312d82d07b4f5c133c78124.jpg,FAIL,3,3,damged; damged; damged,0.793,158.6,True
-2026-12-09T15:12:23,PCB-004,01PCBA-Hole_5_jpg.rf.95cdc5af40e505f04c1582fdf48ad738.jpg,FAIL,4,4,damged; damged; damged; damged,0.810,758.5,True
-2026-12-09T15:12:24,PCB-005,01PCBA-Hole_8_jpg.rf.c4af7588d390f2513fb7cba7d02406a0.jpg,FAIL,3,3,damged; damged; damged,0.782,213.8,True
-2026-12-09T15:12:24,PCB-006,01PCBA-Hole_8_jpg.rf.ce0455ddd9a8524ca33b3827d404e38b.jpg,FAIL,4,3,damged; damged; damged; damged,0.811,218.8,True
-2026-12-09T15:12:24,PCB-007,01pcba_hole_04_jpg.rf.7e057b38ac8b34ead9a54771d50507b5.jpg,FAIL,2,2,damged; damged,0.777,206.5,True
-2026-12-09T15:12:24,PCB-008,01pcba_hole_06_jpg.rf.bb0b6baabdb763bceb3386cb415cde2a.jpg,FAIL,7,7,damged; damged; damged; damged; damged; damged; damged,0.856,171.8,True
-2026-12-09T15:12:25,PCB-009,01pcba_hole_07_jpg.rf.2288384fff5874e4f91259a11180b7ee.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.840,195.7,True
-2026-12-09T15:12:25,PCB-010,02PCBA-Hole_10_jpg.rf.ae66bb4676b4fadf78cef237e043bfbf.jpg,FAIL,4,4,damged; damged; damged; damged,0.804,247.1,True
-2026-12-09T15:12:25,PCB-011,02PCBA-Hole_14_jpg.rf.b5218a48cf8a8b31a046a416c2ddf471.jpg,FAIL,3,3,damged; damged; damged,0.781,193.1,True
-2026-12-09T15:12:25,PCB-012,02PCBA-Hole_2_jpg.rf.24c860034c2bc8bbb526d3fc380f5af1.jpg,FAIL,2,2,damged; damged,0.797,164.7,True
-2026-12-09T15:12:25,PCB-013,02PCBA-Hole_4_jpg.rf.f0705151bd67610f7dfd9f983914ee72.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.784,172.6,True
-2026-12-09T15:12:26,PCB-014,02pcba_hole_09_jpg.rf.32b3ba4e57a4d17f570cd7c729bdd161.jpg,FAIL,9,9,damged; damged; damged; damged; damged; damged; damged; damged; damged,0.779,318.8,True
-2026-12-09T15:12:26,PCB-015,02pcba_hole_10_jpg.rf.b141d7baf35bf50873629b8245ac991c.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.761,191.2,True
-2026-12-09T15:12:26,PCB-016,03pcba_hole_01_jpg.rf.d2fbf5a703c94401d44e9d53f74847c3.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.774,165.0,True
-2026-12-09T15:12:26,PCB-017,03pcba_hole_04_jpg.rf.871d31d48d63ad29bb1e7db1ebd3b6e3.jpg,FAIL,13,13,damged; damged; damged; damged; damged; damged; damged; damged; damged; damged; damged; damged; damged,0.778,173.9,True
-2026-12-09T15:12:27,PCB-018,03pcba_hole_09_jpg.rf.a35e4bcf7ddca59e782d05dfca5f715e.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.784,202.2,True
-2026-12-09T15:12:27,PCB-019,04PCBA-Mouse_bite_2_jpg.rf.50d172d90a6a5b27739d5130f925cc01.jpg,FAIL,2,2,damged; damged,0.801,211.9,True
-2026-12-09T15:12:27,PCB-020,04PCBA-Mouse_bite_5_jpg.rf.6272d9bfcbc65b90020f5d7532d05122.jpg,FAIL,2,2,damged; damged,0.762,167.0,True
-2026-12-09T15:12:27,PCB-021,04PCBA-Mouse_bite_8_jpg.rf.98f49ce19c0d2103aed5ddf015de1746.jpg,FAIL,2,2,damged; damged,0.801,137.6,True
-2026-12-09T15:12:28,PCB-022,04pcba_hole_09_jpg.rf.0de816a8f011fe544853a3b9506fed77.jpg,FAIL,7,7,damged; damged; damged; damged; damged; damged; damged,0.722,271.6,True
-2026-12-09T15:12:29,PCB-023,05PCBA-Hole_2_jpg.rf.b629b7943017038dd7c786cc66ae4cc2.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.816,847.7,True
-2026-12-09T15:12:29,PCB-024,05PCBA-Hole_6_jpg.rf.ad026bf7a76688cff9e3c8118c9e5e08.jpg,FAIL,3,3,damged; damged; damged,0.825,200.4,True
-2026-12-09T15:12:29,PCB-025,IMG_0639_jpeg_jpg.rf.3295fad7f7e975b5f184262c78ca005f.jpg,FAIL,1,1,damged,0.716,221.6,True
-2026-12-09T15:12:30,PCB-026,IMG_0658_jpeg_jpg.rf.7cc46421a88056661ac4e04229741da3.jpg,FAIL,1,1,damged,0.681,516.7,True
-2026-12-09T15:12:30,PCB-027,IMG_0659_jpeg_jpg.rf.5285a60988f37fdbeff77c26deae1127.jpg,FAIL,1,1,damged,0.799,164.8,True
-2026-12-09T15:12:30,PCB-028,IMG_0690_jpeg_jpg.rf.5c3c7581ef24281bf931dada1e1f0f89.jpg,FAIL,1,1,damged,0.722,178.5,True
-2026-12-09T15:12:30,PCB-029,IMG_0714_jpeg_jpg.rf.78fe863df0b077fa04f1e1a8cb60cf83.jpg,FAIL,2,2,damged; damged,0.730,242.9,True
-2026-12-09T15:12:31,PCB-030,IMG_0855_jpeg_jpg.rf.c3f616dd777dcdc59d38a6e8f98f0f13.jpg,FAIL,1,1,damged,0.791,348.0,True
+2026-12-09T15:35:17,PCB-001,01PCBA-Hole_13_jpg.rf.4e8cb5a18f33c9de534c48cbc7e75c3f.jpg,FAIL,2,2,damged; damged,0.788,112.4,True
+2026-12-09T15:35:17,PCB-002,01PCBA-Hole_13_jpg.rf.8a122f3268dd076f2a7ea0127d417267.jpg,FAIL,4,4,damged; damged; damged; damged,0.804,67.9,True
+2026-12-09T15:35:17,PCB-003,01PCBA-Hole_14_jpg.rf.075c91039312d82d07b4f5c133c78124.jpg,FAIL,3,3,damged; damged; damged,0.793,68.4,True
+2026-12-09T15:35:17,PCB-004,01PCBA-Hole_5_jpg.rf.95cdc5af40e505f04c1582fdf48ad738.jpg,FAIL,4,4,damged; damged; damged; damged,0.810,73.8,True
+2026-12-09T15:35:17,PCB-005,01PCBA-Hole_8_jpg.rf.c4af7588d390f2513fb7cba7d02406a0.jpg,FAIL,3,3,damged; damged; damged,0.782,74.6,True
+2026-12-09T15:35:17,PCB-006,01PCBA-Hole_8_jpg.rf.ce0455ddd9a8524ca33b3827d404e38b.jpg,FAIL,4,3,damged; damged; damged; damged,0.811,72.1,True
+2026-12-09T15:35:17,PCB-007,01pcba_hole_04_jpg.rf.7e057b38ac8b34ead9a54771d50507b5.jpg,FAIL,2,2,damged; damged,0.777,73.7,True
+2026-12-09T15:35:17,PCB-008,01pcba_hole_06_jpg.rf.bb0b6baabdb763bceb3386cb415cde2a.jpg,FAIL,7,7,damged; damged; damged; damged; damged; damged; damged,0.856,68.9,True
+2026-12-09T15:35:17,PCB-009,01pcba_hole_07_jpg.rf.2288384fff5874e4f91259a11180b7ee.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.840,70.8,True
+2026-12-09T15:35:17,PCB-010,02PCBA-Hole_10_jpg.rf.ae66bb4676b4fadf78cef237e043bfbf.jpg,FAIL,4,4,damged; damged; damged; damged,0.804,69.5,True
+2026-12-09T15:35:18,PCB-011,02PCBA-Hole_14_jpg.rf.b5218a48cf8a8b31a046a416c2ddf471.jpg,FAIL,3,3,damged; damged; damged,0.781,72.0,True
+2026-12-09T15:35:18,PCB-012,02PCBA-Hole_2_jpg.rf.24c860034c2bc8bbb526d3fc380f5af1.jpg,FAIL,2,2,damged; damged,0.797,75.7,True
+2026-12-09T15:35:18,PCB-013,02PCBA-Hole_4_jpg.rf.f0705151bd67610f7dfd9f983914ee72.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.784,69.6,True
+2026-12-09T15:35:18,PCB-014,02pcba_hole_09_jpg.rf.32b3ba4e57a4d17f570cd7c729bdd161.jpg,FAIL,9,9,damged; damged; damged; damged; damged; damged; damged; damged; damged,0.779,72.0,True
+2026-12-09T15:35:18,PCB-015,02pcba_hole_10_jpg.rf.b141d7baf35bf50873629b8245ac991c.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.761,69.9,True
+2026-12-09T15:35:18,PCB-016,03pcba_hole_01_jpg.rf.d2fbf5a703c94401d44e9d53f74847c3.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.774,108.1,True
+2026-12-09T15:35:18,PCB-017,03pcba_hole_04_jpg.rf.871d31d48d63ad29bb1e7db1ebd3b6e3.jpg,FAIL,13,13,damged; damged; damged; damged; damged; damged; damged; damged; damged; damged; damged; damged; damged,0.778,82.0,True
+2026-12-09T15:35:18,PCB-018,03pcba_hole_09_jpg.rf.a35e4bcf7ddca59e782d05dfca5f715e.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.784,67.2,True
+2026-12-09T15:35:18,PCB-019,04PCBA-Mouse_bite_2_jpg.rf.50d172d90a6a5b27739d5130f925cc01.jpg,FAIL,2,2,damged; damged,0.801,73.1,True
+2026-12-09T15:35:18,PCB-020,04PCBA-Mouse_bite_5_jpg.rf.6272d9bfcbc65b90020f5d7532d05122.jpg,FAIL,2,2,damged; damged,0.762,70.4,True
+2026-12-09T15:35:18,PCB-021,04PCBA-Mouse_bite_8_jpg.rf.98f49ce19c0d2103aed5ddf015de1746.jpg,FAIL,2,2,damged; damged,0.801,69.0,True
+2026-12-09T15:35:19,PCB-022,04pcba_hole_09_jpg.rf.0de816a8f011fe544853a3b9506fed77.jpg,FAIL,7,7,damged; damged; damged; damged; damged; damged; damged,0.722,68.0,True
+2026-12-09T15:35:19,PCB-023,05PCBA-Hole_2_jpg.rf.b629b7943017038dd7c786cc66ae4cc2.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.816,70.3,True
+2026-12-09T15:35:19,PCB-024,05PCBA-Hole_6_jpg.rf.ad026bf7a76688cff9e3c8118c9e5e08.jpg,FAIL,3,3,damged; damged; damged,0.825,67.3,True
+2026-12-09T15:35:19,PCB-025,IMG_0639_jpeg_jpg.rf.3295fad7f7e975b5f184262c78ca005f.jpg,FAIL,1,1,damged,0.716,68.9,True
+2026-12-09T15:35:19,PCB-026,IMG_0658_jpeg_jpg.rf.7cc46421a88056661ac4e04229741da3.jpg,FAIL,1,1,damged,0.681,69.4,True
+2026-12-09T15:35:19,PCB-027,IMG_0659_jpeg_jpg.rf.5285a60988f37fdbeff77c26deae1127.jpg,FAIL,1,1,damged,0.799,71.1,True
+2026-12-09T15:35:19,PCB-028,IMG_0690_jpeg_jpg.rf.5c3c7581ef24281bf931dada1e1f0f89.jpg,FAIL,1,1,damged,0.722,69.9,True
+2026-12-09T15:35:19,PCB-029,IMG_0714_jpeg_jpg.rf.78fe863df0b077fa04f1e1a8cb60cf83.jpg,FAIL,2,2,damged; damged,0.730,70.4,True
+2026-12-09T15:35:19,PCB-030,IMG_0855_jpeg_jpg.rf.c3f616dd777dcdc59d38a6e8f98f0f13.jpg,FAIL,1,1,damged,0.791,69.7,True
+2026-12-09T15:35:19,PCB-031,IMG_0858_jpeg_jpg.rf.5762e33735fc8138d637f696ab5ae9e2.jpg,FAIL,1,1,damged,0.748,70.4,True
+2026-12-09T15:35:19,PCB-032,IMG_0882_jpeg_jpg.rf.8a918da66b0cd847952a56c3b91645e3.jpg,FAIL,1,1,damged,0.777,67.5,True
+2026-12-09T15:35:19,PCB-033,IMG_0883_jpeg_jpg.rf.7f9de21b13c425fc6841de0309e86574.jpg,FAIL,1,1,damged,0.676,66.9,True
+2026-12-09T15:35:20,PCB-034,IMG_0974_jpeg_jpg.rf.e7bed36ece7709bfd4d58909014e6181.jpg,FAIL,1,1,damged,0.755,69.9,True
+2026-12-09T15:35:20,PCB-035,IMG_1884_jpeg_jpg.rf.144ebc537aaa4b7d6b1ba05e64f564ec.jpg,PASS,0,1,,0.000,68.9,False
+2026-12-09T15:35:20,PCB-036,IMG_1890_jpeg_jpg.rf.f8627c0dc930614eaa991a53c62e5a1a.jpg,FAIL,1,1,damged,0.293,69.3,True
+2026-12-09T15:35:20,PCB-037,IMG_1902_jpeg_jpg.rf.6a1bfc83efd057d54325dd7bfde72955.jpg,FAIL,2,1,damged; damged,0.671,66.9,True
+2026-12-09T15:35:20,PCB-038,IMG_1907_jpeg_jpg.rf.0da5550f091bb1653782148488be970d.jpg,PASS,0,2,,0.000,62.7,False
+2026-12-09T15:35:20,PCB-039,IMG_1910_jpeg_jpg.rf.8f08aa1852266279ff971272f8441c0b.jpg,PASS,0,2,,0.000,67.5,False
+2026-12-09T15:35:20,PCB-040,IMG_2052_jpeg_jpg.rf.dcc16f51b76f5a12a7286d0fb2ca1ccc.jpg,FAIL,1,1,damged,0.736,69.4,True
+2026-12-09T15:35:20,PCB-041,IMG_2120_jpeg_jpg.rf.9bbcdf0f4cd7551b452856584f7b76c6.jpg,FAIL,2,1,damged; damged,0.737,71.1,True
+2026-12-09T15:35:20,PCB-042,IMG_2168_jpeg_jpg.rf.e55a692ab1e591db136e2d6d0353eaf8.jpg,FAIL,1,1,damged,0.564,69.9,True
+2026-12-09T15:35:20,PCB-043,IMG_2264_jpeg_jpg.rf.e4a4acc54fc664871609f69416d3fde3.jpg,FAIL,1,1,damged,0.791,69.5,True
+2026-12-09T15:35:20,PCB-044,IMG_2457_jpeg_jpg.rf.14c2d4419b260bfcae5cb4b0907a8621.jpg,FAIL,2,1,damged; damged,0.740,75.4,True
+2026-12-09T15:35:20,PCB-045,IMG_2479_JPG_jpg.rf.09c8641074076edd111bf12f14b490f2.jpg,FAIL,2,1,damged; damged,0.711,69.6,True
+2026-12-09T15:35:21,PCB-046,IMG_2529_JPG_jpg.rf.df1f723c8d2b781f1c198bd4c3096966.jpg,FAIL,2,1,damged; damged,0.569,74.3,True
+2026-12-09T15:35:21,PCB-047,IMG_2532_jpeg_jpg.rf.a2e96c99467453a61b850344c5ea02f0.jpg,FAIL,4,1,damged; damged; damged; damged,0.584,77.8,True
+2026-12-09T15:35:21,PCB-048,IMG_3728_jpeg_jpg.rf.0ec8f03c6a2e75b0a176373cb8dedcde.jpg,FAIL,2,2,damged; damged,0.810,67.6,True
+2026-12-09T15:35:21,PCB-049,IMG_3732_jpeg_jpg.rf.787337d3d8df139beea9867eb929763f.jpg,FAIL,2,2,damged; damged,0.765,72.1,True
+2026-12-09T15:35:21,PCB-050,IMG_3733_jpeg_jpg.rf.2f15b7bc37a8cb002b324c2f186e6f37.jpg,FAIL,2,2,damged; damged,0.808,65.8,True
+2026-12-09T15:35:21,PCB-051,IMG_3734_jpeg_jpg.rf.255880252c548ddf91343e03a85cf099.jpg,FAIL,2,2,damged; damged,0.783,79.8,True
+2026-12-09T15:35:21,PCB-052,IMG_3734_jpeg_jpg.rf.d83a7ac594d32fe26d4a1b3ad8478f74.jpg,FAIL,2,2,damged; damged,0.763,105.5,True
+2026-12-09T15:35:21,PCB-053,IMG_3735_jpeg_jpg.rf.224e9831411a7d0ea23e27bdc57847c7.jpg,FAIL,2,2,damged; damged,0.773,76.1,True
+2026-12-09T15:35:21,PCB-054,IMG_3739_jpeg_jpg.rf.4d5b56ebdd898466e30e87c4a5fd6334.jpg,FAIL,2,2,damged; damged,0.760,70.8,True
+2026-12-09T15:35:21,PCB-055,IMG_3752_jpeg_jpg.rf.31e7978895d504f9f7fc33551c1ce6a2.jpg,FAIL,3,3,damged; damged; damged,0.801,69.8,True
+2026-12-09T15:35:21,PCB-056,IMG_3753_jpeg_jpg.rf.ea16fc78a64e809cf0739714eb510869.jpg,FAIL,3,3,damged; damged; damged,0.795,70.6,True
+2026-12-09T15:35:22,PCB-057,IMG_3755_jpeg_jpg.rf.518587f16e817a5868c9d7e3ef42a341.jpg,FAIL,3,3,damged; damged; damged,0.762,66.5,True
+2026-12-09T15:35:22,PCB-058,IMG_3767_jpeg_jpg.rf.f3c73c00f393d260ef5f43725c83d0d0.jpg,FAIL,3,3,damged; damged; damged,0.793,68.3,True
+2026-12-09T15:35:22,PCB-059,IMG_3770_jpeg_jpg.rf.9d44b4c2448d1d35dc88670040eb6202.jpg,FAIL,3,3,damged; damged; damged,0.793,66.9,True
+2026-12-09T15:35:22,PCB-060,IMG_3772_jpeg_jpg.rf.f11b3dd92efb4e78604e39502e5c303b.jpg,FAIL,3,3,damged; damged; damged,0.786,68.6,True
+2026-12-09T15:35:22,PCB-061,IMG_3774_jpeg_jpg.rf.77824bbe3d8a645794e976c830cf759a.jpg,FAIL,3,3,damged; damged; damged,0.788,66.9,True
+2026-12-09T15:35:22,PCB-062,IMG_3775_jpeg_jpg.rf.90bbe04d3c97d7fb0803ad5cf01c2269.jpg,FAIL,3,3,damged; damged; damged,0.747,69.7,True
+2026-12-09T15:35:22,PCB-063,IMG_3808_jpeg_jpg.rf.737b648afafdd1a0e5c59548d13c0076.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.787,68.7,True
+2026-12-09T15:35:22,PCB-064,IMG_3812_jpeg_jpg.rf.becaffbb15404c62bebd001b3680523a.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.846,74.5,True
+2026-12-09T15:35:22,PCB-065,IMG_3813_jpeg_jpg.rf.cae949ac7b85a473887379dda059e108.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.834,74.8,True
+2026-12-09T15:35:22,PCB-066,IMG_3819_jpeg_jpg.rf.a31c1cf06caa1b0f2f960422d424f877.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.783,81.8,True
+2026-12-09T15:35:22,PCB-067,IMG_3820_jpeg_jpg.rf.33feb965782a3c117dd1c634befe471d.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.796,75.1,True
+2026-12-09T15:35:23,PCB-068,IMG_3821_jpeg_jpg.rf.ffc6cc27b45744b47ee17ad31c472819.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.810,99.8,True
+2026-12-09T15:35:23,PCB-069,IMG_3826_jpeg_jpg.rf.c8dd330be7778841bf5ca3f801608bbd.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.806,108.4,True
+2026-12-09T15:35:23,PCB-070,IMG_3829_jpeg_jpg.rf.a74f35bfce33d76e963ad851000586bb.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.775,113.8,True
+2026-12-09T15:35:23,PCB-071,IMG_3830_jpeg_jpg.rf.e85b536493c764421ebcc076781c2dff.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.784,110.5,True
+2026-12-09T15:35:23,PCB-072,IMG_3831_jpeg_jpg.rf.27cc3e8a453e864c74ab75efaae60215.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.813,104.4,True
+2026-12-09T15:35:23,PCB-073,IMG_3832_jpeg_jpg.rf.7f8b1fda3d11994bd2f7ccaa935834dd.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.783,105.8,True
+2026-12-09T15:35:23,PCB-074,IMG_3837_jpeg_jpg.rf.5da100123b37658277d52575b939581e.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.782,110.4,True
+2026-12-09T15:35:23,PCB-075,IMG_3839_jpeg_jpg.rf.98a049cc3f2b2361049c843cf4660de4.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.783,100.1,True
+2026-12-09T15:35:24,PCB-076,IMG_3840_jpeg_jpg.rf.d8142bfb1258424bb9dce8ef5a4dadee.jpg,FAIL,7,6,damged; damged; damged; damged; damged; damged; damged,0.829,105.2,True
+2026-12-09T15:35:24,PCB-077,IMG_3855_jpeg_jpg.rf.95a7a918445182d557bd2bd029194b81.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.787,104.6,True
+2026-12-09T15:35:24,PCB-078,IMG_3858_jpeg_jpg.rf.c8f9e9118c54ca853e6d776f436143dd.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.783,109.7,True
+2026-12-09T15:35:24,PCB-079,IMG_3870_jpeg_jpg.rf.fe6ee79f8e3d45f7fc6a191e021617eb.jpg,FAIL,3,3,damged; damged; damged,0.807,131.1,True
+2026-12-09T15:35:24,PCB-080,IMG_3871_jpeg_jpg.rf.e357ee5105b4d903720df65ed3489fe5.jpg,FAIL,3,3,damged; damged; damged,0.819,117.4,True
+2026-12-09T15:35:24,PCB-081,IMG_3878_jpeg_jpg.rf.e6e6de78878d828023e47cc5ee017e02.jpg,FAIL,3,3,damged; damged; damged,0.792,116.7,True
+2026-12-09T15:35:24,PCB-082,IMG_3881_jpeg_jpg.rf.beb61038666913827cff2e23de1697b1.jpg,FAIL,1,1,damged,0.781,113.5,True
+2026-12-09T15:35:25,PCB-083,IMG_3884_jpeg_jpg.rf.f3adaa79f06873e202f7b39bd3c5785b.jpg,FAIL,3,1,damged; damged; damged,0.767,123.7,True
+2026-12-09T15:35:25,PCB-084,IMG_3887_jpeg_jpg.rf.aaf141f6b7463e9cd2d1cb44842d168b.jpg,FAIL,1,1,damged,0.749,112.1,True
+2026-12-09T15:35:25,PCB-085,IMG_3890_jpeg_jpg.rf.2966c5e64757cd050373ffd203e69a5d.jpg,FAIL,1,1,damged,0.723,112.7,True
+2026-12-09T15:35:25,PCB-086,IMG_3898_jpeg_jpg.rf.b1aac94c1450b3bf4477629e8e44c7b0.jpg,FAIL,2,2,damged; damged,0.794,140.0,True
+2026-12-09T15:35:25,PCB-087,IMG_3903_jpeg_jpg.rf.c04c073e43529a0e9f90c34dbf7c00dd.jpg,FAIL,2,2,damged; damged,0.771,112.2,True
+2026-12-09T15:35:25,PCB-088,IMG_3919_jpeg_jpg.rf.95d19a52ddf6585aa9fcd2d12d3ee477.jpg,FAIL,2,2,damged; damged,0.798,108.0,True
+2026-12-09T15:35:25,PCB-089,IMG_3924_jpeg_jpg.rf.7595a0ccd260c8e5dcf6efa8fd421676.jpg,FAIL,2,2,damged; damged,0.763,110.2,True
+2026-12-09T15:35:26,PCB-090,img_a002_jpeg_jpg.rf.fd7070631a1d0457a74e1a0920355f8c.jpg,FAIL,3,2,damged; damged; damged,0.772,100.7,True
+2026-12-09T15:35:26,PCB-091,img_a009_jpeg_jpg.rf.8ff32a224893f4f2c3bf1486a98503c4.jpg,FAIL,2,1,Short_circuit; damged,0.612,101.9,True
+2026-12-09T15:35:26,PCB-092,img_a009_jpeg_jpg.rf.94fc669a9970cb778d0f1f558c8ea03c.jpg,FAIL,2,1,damged; Short_circuit,0.485,103.7,True
+2026-12-09T15:35:26,PCB-093,img_a010_jpeg_jpg.rf.56cf73ba2038f1b1aef178a0e0307a57.jpg,FAIL,1,1,damged,0.581,102.8,True
+2026-12-09T15:35:26,PCB-094,slug_soldering_original_SlugSoldering_0027-jpg_4c94777b-8757-40f3-a17d-405d89bdbdec_jpg.rf.e13b6b0e0044023b66a91a6a677b4bc1.jpg,FAIL,2,1,Short_circuit; Short_circuit,0.467,100.6,True
+2026-12-09T15:35:26,PCB-095,slug_soldering_original_SlugSoldering_0028-jpg_0ba4238c-380a-4824-93e9-b1e03e03cf28_jpg.rf.7d1af2fa12bf414bbe0b8b73c6d2d915.jpg,FAIL,2,1,slug; slug,0.677,100.5,True
+2026-12-09T15:35:26,PCB-096,slug_soldering_original_SlugSoldering_0028-jpg_be06c8ff-6417-41a7-a181-435ba857bad2_jpg.rf.79b6fb4ad42aa6db4e5b434a3f01ca63.jpg,FAIL,2,1,slug; slug,0.653,102.4,True
+2026-12-09T15:35:26,PCB-097,slug_soldering_original_SlugSoldering_0030-jpg_ce3f9b09-d04e-48ec-bcd7-2c1d6f973b64_jpg.rf.672739dff3165b5a251ae419dc83aebd.jpg,FAIL,3,2,slug; slug; slug,0.459,102.2,True
+2026-12-09T15:35:26,PCB-098,slug_soldering_original_SlugSoldering_0030-jpg_dcdd8550-fdb1-4bc0-99c9-d3ca6620360d_jpg.rf.82d1db05aea7357e10c281cc31119128.jpg,FAIL,3,2,slug; slug; slug,0.511,104.3,True
+2026-12-09T15:35:27,PCB-099,slug_soldering_original_SlugSoldering_0032-jpg_dd06d6d3-ede6-4fcd-8606-beae623dfa85_jpg.rf.c8621327cc06dbd65c3c5a7c1cb63fcd.jpg,FAIL,2,1,slug; Short_circuit,0.864,103.1,True
+2026-12-09T15:35:27,PCB-100,slug_soldering_original_SlugSoldering_0047-jpg_272a0ed2-fa1f-42f2-9332-772aa0111646_jpg.rf.a99a5e0f960a181419af9b5e6a876486.jpg,FAIL,1,1,redundant,0.381,98.5,True
+2026-12-09T15:35:27,PCB-101,slug_soldering_original_SlugSoldering_0131-JPG_0b57208a-f252-41e4-87f2-f0b2e1f15727_JPG.rf.159e45fdf714448390256f0475e12808.jpg,PASS,0,2,,0.000,101.6,False
+2026-12-09T15:35:27,PCB-102,slug_soldering_original_SlugSoldering_0131-JPG_2b4dd109-9283-45ab-b3e6-82256d49156c_JPG.rf.e0921b0d71b862614556b4c7bca2eed8.jpg,FAIL,2,2,Short_circuit; Short_circuit,0.313,97.9,True
+2026-12-09T15:35:27,PCB-103,slug_soldering_original_SlugSoldering_0131-JPG_78d11500-9d00-4323-b7f1-e22da451e981_JPG.rf.e27572f986b106cfa3af469081e14349.jpg,PASS,0,2,,0.000,103.0,False
+2026-12-09T15:35:27,PCB-104,slug_soldering_original_SlugSoldering_0132-JPG_9265cb54-c342-421f-aa41-5228d4bcbd9b_JPG.rf.a2f7368630de97a357a3f58ff0475567.jpg,FAIL,1,2,slug,0.288,103.2,True
+2026-12-09T15:35:27,PCB-105,soldering_shorted_original_SolderingShorted_0005-jpg_263d37cd-ea9a-40a5-b1a7-babd6c842ccd_jpg.rf.6ca4b7aae2e6ccf8de83a94191d32b55.jpg,FAIL,1,1,Short_circuit,0.338,100.6,True
+2026-12-09T15:35:27,PCB-106,soldering_shorted_original_SolderingShorted_0135-JPG_5d6a0236-6cd7-4590-864a-41aa2afaa3e9_JPG.rf.b0c7e9420b6fa7b16be780bf050749fa.jpg,FAIL,3,1,Short_circuit; Short_circuit; Short_circuit,0.759,101.0,True
+2026-12-09T15:35:28,PCB-107,SolderingShorted_0005_jpg.rf.b62b737ddda73f658b0555c96a222ded.jpg,FAIL,1,1,Short_circuit,0.299,114.3,True
+2026-12-09T15:35:28,PCB-108,SolderingShorted_0019_jpg.rf.19646ca2fd9b53dd004b5be6ba58d05d.jpg,FAIL,1,1,Short_circuit,0.357,144.5,True
+2026-12-09T15:35:28,PCB-109,SolderingShorted_0020_jpg.rf.95147d3b2132e38b265da8e8a7c16418.jpg,PASS,0,1,,0.000,132.3,False
+2026-12-09T15:35:28,PCB-110,Spillover_0075_jpg.rf.0a4c51f003b3df368ec7f0df8e38a392.jpg,FAIL,6,8,Short_circuit; Short_circuit; Short_circuit; Short_circuit; spillover; spillover,0.658,106.2,True
+2026-12-09T15:35:28,PCB-111,Spillover_0149_jpg.rf.0d6529eb7925e31e3d730e56eade0263.jpg,FAIL,2,4,spillover; spillover,0.580,104.6,True
+2026-12-09T15:35:28,PCB-112,Spillover_0152_jpg.rf.753012fc1422928dbae572e42a6cf598.jpg,FAIL,2,4,spillover; spillover,0.564,103.1,True
+2026-12-09T15:35:28,PCB-113,spillover_original_Spillover_0138-jpg_3558e0d5-26bc-4429-9dba-fff122bfe9ed_jpg.rf.b4c639b94cfccd2da6b5c43abc1694f9.jpg,FAIL,2,3,spillover; spillover,0.534,101.2,True
+2026-12-09T15:35:29,PCB-114,spillover_original_Spillover_0140-jpg_05379d7f-7c99-49a3-abec-a8c666e572e9_jpg.rf.4ccafaf0acd8ad45c831bf93cd414445.jpg,FAIL,6,7,spillover; spillover; spillover; spillover; spillover; spillover,0.560,97.1,True
+2026-12-09T15:35:29,PCB-115,spillover_original_Spillover_0140-jpg_dc559400-11c2-4e8e-ad4e-52da61465677_jpg.rf.66cdc29e439b91e45adfd78236941788.jpg,FAIL,9,11,spillover; spillover; spillover; spillover; spillover; spillover; spillover; spillover; spillover,0.619,101.4,True
+2026-12-09T15:35:29,PCB-116,spillover_original_Spillover_0146-jpg_69130750-105f-4bba-b467-070e0d3319a6_jpg.rf.dc8948392b9ea8e30631e79d1fcf6765.jpg,FAIL,1,2,spillover,0.552,96.8,True
+2026-12-09T15:35:29,PCB-117,spillover_original_Spillover_0149-jpg_6e6b025f-a143-444b-bc8b-c511006dbf0d_jpg.rf.832edcef7aed7e5ca3658c9488b96083.jpg,FAIL,2,4,spillover; spillover,0.581,98.1,True
+2026-12-09T15:35:29,PCB-118,spillover_original_Spillover_0151-jpg_845565d5-8fd9-4229-8b64-719cab31e97f_jpg.rf.c1d4d74c9731f758f41c31d4360443c9.jpg,FAIL,2,3,spillover; spillover,0.514,92.6,True
+2026-12-09T15:35:29,PCB-119,spillover_original_Spillover_0152-jpg_326396e5-d0d6-4f4e-8a4d-77dc5a7ad7be_jpg.rf.e16dff693fe8af5c9e4fa2cc77b59e49.jpg,FAIL,2,4,spillover; spillover,0.549,99.5,True
