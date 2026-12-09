@@ -1,21 +1,22 @@
+from pathlib import Path
 from ultralytics import YOLO
 
+DATASET = Path(r"C:\Users\Admin\Documents\aoi-project\PCB Defect.v2i.yolov8")
 model = YOLO("models/best.pt")
-print("CLASSES:", model.names)
+print("MODEL CLASSES:", model.names)
 
-test_file = "test_images/04PCBA-Mouse_bite_2_jpg.rf.50d172d90a6a5b27739d5130f925cc01.jpg"
+images = sorted((DATASET / "test" / "images").glob("*.jpg"))[:20]
+total = 0
 
-results = model.predict(
-    source=test_file,
-    conf=0.001,     # lowest possible threshold, forces every box through
-    save=True,
-    verbose=True,
-)
+for img in images:
+    label = DATASET / "test" / "labels" / (img.stem + ".txt")
+    truth = 0
+    if label.exists():
+        truth = len([l for l in label.read_text().splitlines() if l.strip()])
 
-boxes = results[0].boxes
-print(f"Raw box count: {len(boxes)}")
+    res = model.predict(str(img), conf=0.10, verbose=False)[0]
+    names = [model.names[int(b.cls[0])] for b in res.boxes]
+    total += len(names)
+    print(f"{img.name[:35]:35} truth={truth}  predicted={len(names)}  {names}")
 
-for box in boxes:
-    class_id = int(box.cls[0].item())
-    confidence = float(box.conf[0].item())
-    print(f"  class={model.names[class_id]}  conf={confidence:.4f}")
+print("TOTAL raw detections:", total)

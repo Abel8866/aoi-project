@@ -23,7 +23,6 @@ DEFECT_CLASSES = {
     "solder_bridge",
 }
 
-
 def initialise_log():
     """Create the CSV inspection log if it does not exist."""
 

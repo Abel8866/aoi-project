@@ -1,0 +1,31 @@
+timestamp,board_id,image,verdict,predicted_defects,real_defects,detected_classes,max_confidence,inference_ms,verdict_correct
+2026-12-09T15:12:22,PCB-001,01PCBA-Hole_13_jpg.rf.4e8cb5a18f33c9de534c48cbc7e75c3f.jpg,FAIL,2,2,damged; damged,0.788,279.9,True
+2026-12-09T15:12:22,PCB-002,01PCBA-Hole_13_jpg.rf.8a122f3268dd076f2a7ea0127d417267.jpg,FAIL,4,4,damged; damged; damged; damged,0.804,156.3,True
+2026-12-09T15:12:23,PCB-003,01PCBA-Hole_14_jpg.rf.075c91039312d82d07b4f5c133c78124.jpg,FAIL,3,3,damged; damged; damged,0.793,158.6,True
+2026-12-09T15:12:23,PCB-004,01PCBA-Hole_5_jpg.rf.95cdc5af40e505f04c1582fdf48ad738.jpg,FAIL,4,4,damged; damged; damged; damged,0.810,758.5,True
+2026-12-09T15:12:24,PCB-005,01PCBA-Hole_8_jpg.rf.c4af7588d390f2513fb7cba7d02406a0.jpg,FAIL,3,3,damged; damged; damged,0.782,213.8,True
+2026-12-09T15:12:24,PCB-006,01PCBA-Hole_8_jpg.rf.ce0455ddd9a8524ca33b3827d404e38b.jpg,FAIL,4,3,damged; damged; damged; damged,0.811,218.8,True
+2026-12-09T15:12:24,PCB-007,01pcba_hole_04_jpg.rf.7e057b38ac8b34ead9a54771d50507b5.jpg,FAIL,2,2,damged; damged,0.777,206.5,True
+2026-12-09T15:12:24,PCB-008,01pcba_hole_06_jpg.rf.bb0b6baabdb763bceb3386cb415cde2a.jpg,FAIL,7,7,damged; damged; damged; damged; damged; damged; damged,0.856,171.8,True
+2026-12-09T15:12:25,PCB-009,01pcba_hole_07_jpg.rf.2288384fff5874e4f91259a11180b7ee.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.840,195.7,True
+2026-12-09T15:12:25,PCB-010,02PCBA-Hole_10_jpg.rf.ae66bb4676b4fadf78cef237e043bfbf.jpg,FAIL,4,4,damged; damged; damged; damged,0.804,247.1,True
+2026-12-09T15:12:25,PCB-011,02PCBA-Hole_14_jpg.rf.b5218a48cf8a8b31a046a416c2ddf471.jpg,FAIL,3,3,damged; damged; damged,0.781,193.1,True
+2026-12-09T15:12:25,PCB-012,02PCBA-Hole_2_jpg.rf.24c860034c2bc8bbb526d3fc380f5af1.jpg,FAIL,2,2,damged; damged,0.797,164.7,True
+2026-12-09T15:12:25,PCB-013,02PCBA-Hole_4_jpg.rf.f0705151bd67610f7dfd9f983914ee72.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.784,172.6,True
+2026-12-09T15:12:26,PCB-014,02pcba_hole_09_jpg.rf.32b3ba4e57a4d17f570cd7c729bdd161.jpg,FAIL,9,9,damged; damged; damged; damged; damged; damged; damged; damged; damged,0.779,318.8,True
+2026-12-09T15:12:26,PCB-015,02pcba_hole_10_jpg.rf.b141d7baf35bf50873629b8245ac991c.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.761,191.2,True
+2026-12-09T15:12:26,PCB-016,03pcba_hole_01_jpg.rf.d2fbf5a703c94401d44e9d53f74847c3.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.774,165.0,True
+2026-12-09T15:12:26,PCB-017,03pcba_hole_04_jpg.rf.871d31d48d63ad29bb1e7db1ebd3b6e3.jpg,FAIL,13,13,damged; damged; damged; damged; damged; damged; damged; damged; damged; damged; damged; damged; damged,0.778,173.9,True
+2026-12-09T15:12:27,PCB-018,03pcba_hole_09_jpg.rf.a35e4bcf7ddca59e782d05dfca5f715e.jpg,FAIL,6,6,damged; damged; damged; damged; damged; damged,0.784,202.2,True
+2026-12-09T15:12:27,PCB-019,04PCBA-Mouse_bite_2_jpg.rf.50d172d90a6a5b27739d5130f925cc01.jpg,FAIL,2,2,damged; damged,0.801,211.9,True
+2026-12-09T15:12:27,PCB-020,04PCBA-Mouse_bite_5_jpg.rf.6272d9bfcbc65b90020f5d7532d05122.jpg,FAIL,2,2,damged; damged,0.762,167.0,True
+2026-12-09T15:12:27,PCB-021,04PCBA-Mouse_bite_8_jpg.rf.98f49ce19c0d2103aed5ddf015de1746.jpg,FAIL,2,2,damged; damged,0.801,137.6,True
+2026-12-09T15:12:28,PCB-022,04pcba_hole_09_jpg.rf.0de816a8f011fe544853a3b9506fed77.jpg,FAIL,7,7,damged; damged; damged; damged; damged; damged; damged,0.722,271.6,True
+2026-12-09T15:12:29,PCB-023,05PCBA-Hole_2_jpg.rf.b629b7943017038dd7c786cc66ae4cc2.jpg,FAIL,5,5,damged; damged; damged; damged; damged,0.816,847.7,True
+2026-12-09T15:12:29,PCB-024,05PCBA-Hole_6_jpg.rf.ad026bf7a76688cff9e3c8118c9e5e08.jpg,FAIL,3,3,damged; damged; damged,0.825,200.4,True
+2026-12-09T15:12:29,PCB-025,IMG_0639_jpeg_jpg.rf.3295fad7f7e975b5f184262c78ca005f.jpg,FAIL,1,1,damged,0.716,221.6,True
+2026-12-09T15:12:30,PCB-026,IMG_0658_jpeg_jpg.rf.7cc46421a88056661ac4e04229741da3.jpg,FAIL,1,1,damged,0.681,516.7,True
+2026-12-09T15:12:30,PCB-027,IMG_0659_jpeg_jpg.rf.5285a60988f37fdbeff77c26deae1127.jpg,FAIL,1,1,damged,0.799,164.8,True
+2026-12-09T15:12:30,PCB-028,IMG_0690_jpeg_jpg.rf.5c3c7581ef24281bf931dada1e1f0f89.jpg,FAIL,1,1,damged,0.722,178.5,True
+2026-12-09T15:12:30,PCB-029,IMG_0714_jpeg_jpg.rf.78fe863df0b077fa04f1e1a8cb60cf83.jpg,FAIL,2,2,damged; damged,0.730,242.9,True
+2026-12-09T15:12:31,PCB-030,IMG_0855_jpeg_jpg.rf.c3f616dd777dcdc59d38a6e8f98f0f13.jpg,FAIL,1,1,damged,0.791,348.0,True
