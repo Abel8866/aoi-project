@@ -10,13 +10,36 @@ class InspectionEngine:
         self.fail_count = 0
         self.error_count = 0
 
-    def inspect(self, detection_result):
+    def inspect(
+        self,
+        detection_result,
+        image_validation,
+        pcb_validation
+    ):
 
         self.total_inspections += 1
 
-        if not isinstance(detection_result, dict):
+        # Check image quality
+        if not image_validation.get("valid", False):
+
             return self._error_result(
-                "Invalid detection result format."
+                "Image validation failed: "
+                + image_validation.get("message", "Unknown error")
+            )
+
+        # Check PCB candidate
+        if not pcb_validation.get("candidate_found", False):
+
+            return self._error_result(
+                "PCB presence validation failed: "
+                + pcb_validation.get("message", "No candidate found")
+            )
+
+        # Check detection result
+        if not isinstance(detection_result, dict):
+
+            return self._error_result(
+                "Invalid detection result."
             )
 
         detections = detection_result.get("detections")
@@ -26,16 +49,19 @@ class InspectionEngine:
         )
 
         if not isinstance(detections, list):
+
             return self._error_result(
-                "Detection list is missing or invalid."
+                "Invalid detection list."
             )
 
         if not isinstance(inference_time, (int, float)):
+
             return self._error_result(
-                "Inference time is missing or invalid."
+                "Invalid inference time."
             )
 
         if inference_time < 0:
+
             return self._error_result(
                 "Invalid inference time."
             )
@@ -59,7 +85,8 @@ class InspectionEngine:
             "defect_count": defect_count,
             "defects": detections,
             "inference_time_ms": round(
-                inference_time, 2
+                inference_time,
+                2
             )
         }
 
@@ -71,5 +98,8 @@ class InspectionEngine:
             "inspection_id": self.total_inspections,
             "timestamp": datetime.now().isoformat(),
             "status": "ERROR",
+            "defect_count": 0,
+            "defects": [],
+            "inference_time_ms": 0,
             "message": message
         }
