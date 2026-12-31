@@ -1,0 +1,195 @@
+
+========== COMPLETE PCB EVALUATION ==========
+
+--- COMPLETE_PCB ---
+00020__1024__1648___1648.png | Predicted: True | CORRECT
+anne-nygard-H8rKjwyj1Og-unsplash.jpg | Predicted: True | CORRECT
+Atari-Lynx-Motherboard-Top.jpg | Predicted: True | CORRECT
+ATTIOT_Bottom.jpg | Predicted: True | CORRECT
+ATTIOT_Top.JPG | Predicted: True | CORRECT
+CanoScan_5600F_main_PCB_top_view.jpg | Predicted: True | CORRECT
+DigitalDiscovery.jpg | Predicted: True | CORRECT
+EPIA-P720-top_view_(3919198440).jpg | Predicted: True | CORRECT
+MicroZed_Bottom.jpg | Predicted: True | CORRECT
+MicroZed_Top.jpg | Predicted: True | CORRECT
+ML365_Top.jpg | Predicted: True | CORRECT
+Nintendo-N64-Motherboard-Top.jpg | Predicted: True | CORRECT
+pcb-vision-15.png | Predicted: True | CORRECT
+pcb-vision-16.png | Predicted: True | CORRECT
+pcb-vision-18.png | Predicted: True | CORRECT
+pcb-vision-2.png | Predicted: True | CORRECT
+pcb-vision-41.png | Predicted: True | CORRECT
+pcb-vision-48.png | Predicted: True | CORRECT
+pcb-vision-8.png | Predicted: True | CORRECT
+pcb-vision-9.png | Predicted: True | CORRECT
+PCBA_105.jpg | Predicted: True | CORRECT
+PCBA_113.jpg | Predicted: True | CORRECT
+PCBA_115.jpg | Predicted: True | CORRECT
+PCBA_118.jpg | Predicted: True | CORRECT
+PCBA_119.jpg | Predicted: True | CORRECT
+PCBA_12.jpg | Predicted: True | CORRECT
+PCBA_123.jpg | Predicted: True | CORRECT
+PCBA_128.jpg | Predicted: True | CORRECT
+PCBA_129.jpg | Predicted: True | CORRECT
+PCBA_145.jpg | Predicted: True | CORRECT
+PCBA_15.jpg | Predicted: True | CORRECT
+PCBA_155.jpg | Predicted: True | CORRECT
+PCBA_156.jpg | Predicted: True | CORRECT
+PCBA_17.jpg | Predicted: True | CORRECT
+PCBA_172.jpg | Predicted: True | CORRECT
+PCBA_174.jpg | Predicted: True | CORRECT
+PCBA_19.jpg | Predicted: True | CORRECT
+PCBA_217.jpeg | Predicted: True | CORRECT
+PCBA_228.jpg | Predicted: True | CORRECT
+PCBA_241.jpg | Predicted: True | CORRECT
+PCBA_242.jpg | Predicted: True | CORRECT
+PCBA_252.jpg | Predicted: True | CORRECT
+PCBA_27.jpg | Predicted: True | CORRECT
+PCBA_28.jpg | Predicted: True | CORRECT
+PCBA_283.jpg | Predicted: True | CORRECT
+PCBA_309.jpg | Predicted: True | CORRECT
+PCBA_312.jpg | Predicted: True | CORRECT
+PCBA_34.jpg | Predicted: True | CORRECT
+PCBA_362.jpg | Predicted: True | CORRECT
+PCBA_363.png | Predicted: True | CORRECT
+PCBA_373.jpg | Predicted: True | CORRECT
+PCBA_503.jpg | Predicted: True | CORRECT
+PCBA_519.jpg | Predicted: True | CORRECT
+PCBA_521.jpg | Predicted: True | CORRECT
+PCBA_527.jpg | Predicted: True | CORRECT
+PCBA_532.jpg | Predicted: True | CORRECT
+PCBA_541.jpg | Predicted: True | CORRECT
+PCBA_550.jpg | Predicted: True | CORRECT
+PCBA_57.jpg | Predicted: True | CORRECT
+PCBA_575.jpg | Predicted: True | CORRECT
+PCBA_578.jpg | Predicted: True | CORRECT
+PCBA_579.jpg | Predicted: True | CORRECT
+PCBA_595.jpg | Predicted: True | CORRECT
+PCBA_60.jpg | Predicted: True | CORRECT
+PCBA_63.jpg | Predicted: True | CORRECT
+PCBA_67.jpg | Predicted: True | CORRECT
+PCBA_69.jpg | Predicted: True | CORRECT
+PCBA_75.jpg | Predicted: True | CORRECT
+PCBA_77.jpg | Predicted: True | CORRECT
+PCBA_79.jpg | Predicted: True | CORRECT
+PCBA_80.jpg | Predicted: True | CORRECT
+PCBA_81.jpg | Predicted: True | CORRECT
+PCBA_89.jpg | Predicted: True | CORRECT
+PCBA_95.jpg | Predicted: True | CORRECT
+PCBA_97.jpg | Predicted: True | CORRECT
+Pin_side_of_Gateway_Intel_586_133_MHz_PCI_MB_-Part_-MBDSAC010ADWW-_(15828469933).jpg | Predicted: True | CORRECT
+s11_front3.png | Predicted: True | CORRECT
+s14_back2.png | Predicted: True | CORRECT
+s16_back.png | Predicted: True | CORRECT
+s4_back.png | Predicted: True | CORRECT
+s7_back.png | Predicted: True | CORRECT
+Simple_ATmega325_Development_Board_(8414307586).jpg | Predicted: True | CORRECT
+umberto-jXd2FSvcRr8-unsplash.jpg | Predicted: True | CORRECT
+XLVDSproSupply_Bottom1.jpg | Predicted: True | CORRECT
+
+--- PARTIAL_PCB ---
+00001__1024__2472___4992.png | Predicted: True | INCORRECT
+00001__1024__2472___824.png | Predicted: True | INCORRECT
+00001__1024__3296___4120.png | Predicted: True | INCORRECT
+00001__1024__4120___3296.png | Predicted: True | INCORRECT
+00001__1024__5144___2472.png | Predicted: True | INCORRECT
+00001__1024__5144___824.png | Predicted: True | INCORRECT
+00001__1024__824___1648.png | Predicted: True | INCORRECT
+00001__1024__824___3296.png | Predicted: True | INCORRECT
+00001__1024__824___4992.png | Predicted: True | INCORRECT
+00025__1024__3088___1648.png | Predicted: True | INCORRECT
+00025__1024__3088___1984.png | Predicted: True | INCORRECT
+00055__1024__3296___824.png | Predicted: True | INCORRECT
+00055__1024__4944___824.png | Predicted: False | CORRECT
+00055__1024__5144___2736.png | Predicted: True | INCORRECT
+00147__1024__2472___2736.png | Predicted: False | CORRECT
+00147__1024__3296___1648.png | Predicted: False | CORRECT
+00147__1024__4120___2736.png | Predicted: False | CORRECT
+00147__1024__5144___0.png | Predicted: True | INCORRECT
+00147__1024__824___2472.png | Predicted: False | CORRECT
+ACM-109_Top.jpg | Predicted: False | CORRECT
+PCBA_179.jpg | Predicted: True | INCORRECT
+PCBA_500.jpg | Predicted: False | CORRECT
+PCBA_530.jpg | Predicted: True | INCORRECT
+PCBA_540.jpg | Predicted: True | INCORRECT
+PCBA_609.jpeg | Predicted: True | INCORRECT
+PCBA_610.jpeg | Predicted: True | INCORRECT
+PCBA_621.jpg | Predicted: True | INCORRECT
+PCBA_622.jpg | Predicted: True | INCORRECT
+PS2-SCPH39001-PSU.jpg | Predicted: False | CORRECT
+vishnu-mohanan-vE6WEdZA6Vg-unsplash.jpg | Predicted: True | INCORRECT
+
+--- NON_PCB ---
+3dvisu-A4MkgsyXt1Q-unsplash.jpg | Predicted: False | CORRECT
+chirayu-trivedi-twOIx6I35tk-unsplash.jpg | Predicted: True | INCORRECT
+deva-darshan-Jt9syHEhrPE-unsplash.jpg | Predicted: True | INCORRECT
+engin-akyurt-HEMIBJ8QQuA-unsplash.jpg | Predicted: False | CORRECT
+gareth-david-krP9Mhe-vzc-unsplash.jpg | Predicted: True | INCORRECT
+giorgio-trovato-bYhDEWgqYLM-unsplash.jpg | Predicted: False | CORRECT
+jay-zhang-ZByWaPXD2fU-unsplash.jpg | Predicted: True | INCORRECT
+kenrick-baksh-Wm8opOd-MDE-unsplash.jpg | Predicted: True | INCORRECT
+laura-ockel-UQ2Fw_9oApU-unsplash.jpg | Predicted: True | INCORRECT
+logan-voss-DPbrB2EbSDM-unsplash.jpg | Predicted: False | CORRECT
+lucas-george-wendt-ddPQgDMEIpw-unsplash.jpg | Predicted: False | CORRECT
+maxence-pira-7hR3FrFs4Q0-unsplash.jpg | Predicted: True | INCORRECT
+nina-mercado-ygl027z_Iw0-unsplash.jpg | Predicted: True | INCORRECT
+roberto-sorin-ZZ3qxWFZNRg-unsplash.jpg | Predicted: True | INCORRECT
+rod-long-adfiN5E_RP0-unsplash.jpg | Predicted: True | INCORRECT
+scott-rodgerson-PSpf_XgOM5w-unsplash.jpg | Predicted: False | CORRECT
+screencapture-localhost-8501-2026-12-29-14_03_11.png | Predicted: False | CORRECT
+tahamie-farooqui-sMpQT_AZStQ-unsplash.jpg | Predicted: True | INCORRECT
+tekton-jlY6nV_STIw-unsplash.jpg | Predicted: False | CORRECT
+
+--- UNUSABLE ---
+PCBA_248.png | Predicted: True | EXCLUDED FROM PCB METRICS
+PCBA_258.jpg | Predicted: False | EXCLUDED FROM PCB METRICS
+PCBA_300.jpg | Predicted: True | EXCLUDED FROM PCB METRICS
+PCBA_349.jpg | Predicted: True | EXCLUDED FROM PCB METRICS
+PCBA_378.jpg | Predicted: True | EXCLUDED FROM PCB METRICS
+PCBA_535.jpg | Predicted: True | EXCLUDED FROM PCB METRICS
+PCBA_563.jpg | Predicted: True | EXCLUDED FROM PCB METRICS
+PCBA_565.jpg | Predicted: True | EXCLUDED FROM PCB METRICS
+
+========== CATEGORY SUMMARY ==========
+
+COMPLETE_PCB
+Total: 84
+Correct: 84
+Incorrect: 0
+Accuracy: 100.00%
+
+PARTIAL_PCB
+Total: 30
+Correct: 8
+Incorrect: 22
+Accuracy: 26.67%
+
+NON_PCB
+Total: 19
+Correct: 8
+Incorrect: 11
+Accuracy: 42.11%
+
+UNUSABLE
+Total: 8
+Excluded from PCB-presence metrics.
+
+========== CONFUSION MATRIX ==========
+True Positives:  84
+False Positives: 33
+True Negatives:  16
+False Negatives: 0
+
+========== PERFORMANCE METRICS ==========
+Evaluated images: 133
+Accuracy:         75.19%
+Precision:        71.79%
+Recall:           100.00%
+Specificity:      32.65%
+F1-score:         83.58%
+
+========== ERROR COLLECTION ==========
+False positives: 33
+False negatives: 0
+
+Results saved in: C:\Users\Admin\Documents\aoi-project\runs\evaluation_v2_20261230_204736

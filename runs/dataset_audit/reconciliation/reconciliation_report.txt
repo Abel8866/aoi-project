@@ -1,0 +1,165 @@
+DATASET-LABEL RECONCILIATION
+
+Scope: reconciliation of the existing dataset audit only. No image, folder, label,
+production code, or prior experiment output was changed by this script.
+
+1. FILE-RECORDED FACTS
+Inventory rows: 133 (unique relative paths).
+Current folder counts: complete_pcb=84, partial_pcb=30, non_pcb=19.
+Unreadable/missing source images: 0; current SHA-256 values match the inventory for all 133 files.
+Current parent folders match the inventory category fields for all 133 files.
+These are counts of current folder assignments, not independently validated ground truth.
+
+2. EXISTING HUMAN VISUAL ANNOTATIONS
+All 133 rows say visual_review_status=manually_reviewed; 0 are marked pending.
+The ambiguous_images.csv contains 118 rows, exactly matching manual_review_required=True.
+Flagged rows by current folder: complete_pcb=84, partial_pcb=30, non_pcb=4.
+Therefore, the 118-row list is not a list of images with no visual review. The inventory
+has no separate final_category_decision field, so its review flag alone cannot establish
+whether a final category decision was made.
+PCB identified: complete_pcb 83 yes / 1 no; partial_pcb 29 yes / 1 no;
+non_pcb 0 yes / 17 no / 2 uncertain.
+The visual annotations are human observations copied from the audit; they are not new
+labels or algorithmic predictions.
+
+3. POTENTIAL LABEL ISSUES
+15 images have a specific visual annotation that conflicts with, or may conflict with,
+the current folder under a completeness-based interpretation. These are possible issues,
+not confirmed relabeling instructions. See potential_label_issues.csv.
+Potential issue paths:
+  - complete_pcb/00020__1024__1648___1648.png
+  - complete_pcb/PCBA_155.jpg
+  - complete_pcb/PCBA_172.jpg
+  - complete_pcb/PCBA_174.jpg
+  - complete_pcb/PCBA_19.jpg
+  - complete_pcb/PCBA_362.jpg
+  - complete_pcb/PCBA_503.jpg
+  - complete_pcb/PCBA_519.jpg
+  - complete_pcb/PCBA_521.jpg
+  - complete_pcb/PCBA_532.jpg
+  - complete_pcb/umberto-jXd2FSvcRr8-unsplash.jpg
+  - partial_pcb/ACM-109_Top.jpg
+  - partial_pcb/PCBA_179.jpg
+  - partial_pcb/PCBA_500.jpg
+  - partial_pcb/PS2-SCPH39001-PSU.jpg
+
+Potential issues by current folder: complete_pcb=11, partial_pcb=4.
+4. OTHER CASES REQUIRING A FINAL HUMAN DECISION
+7 additional images have uncertain PCB identity or uncertain completeness and are
+separate from the 15 potential label issues. unresolved_cases.csv includes both
+groups (22 total rows); reconciliation_group distinguishes them.
+In particular, 2 non_pcb images have uncertain electronic-looking patterns:
+Uncertain non_pcb paths:
+  - non_pcb/logan-voss-DPbrB2EbSDM-unsplash.jpg
+  - non_pcb/maxence-pira-7hR3FrFs4Q0-unsplash.jpg
+
+5. CLOSE-UPS, FRAMING, MODULES, AND AMBIGUITIES
+Visually identifiable PCB close-ups (pcb_visually_identifiable=yes and close_up=yes): 43.
+Close-up paths:
+  - complete_pcb/00020__1024__1648___1648.png
+  - complete_pcb/PCBA_113.jpg
+  - complete_pcb/PCBA_115.jpg
+  - complete_pcb/PCBA_118.jpg
+  - complete_pcb/PCBA_129.jpg
+  - complete_pcb/PCBA_155.jpg
+  - complete_pcb/PCBA_172.jpg
+  - complete_pcb/PCBA_174.jpg
+  - complete_pcb/PCBA_19.jpg
+  - complete_pcb/PCBA_362.jpg
+  - complete_pcb/PCBA_519.jpg
+  - complete_pcb/PCBA_521.jpg
+  - complete_pcb/PCBA_527.jpg
+  - complete_pcb/PCBA_532.jpg
+  - complete_pcb/PCBA_595.jpg
+  - complete_pcb/PCBA_79.jpg
+  - complete_pcb/umberto-jXd2FSvcRr8-unsplash.jpg
+  - partial_pcb/00001__1024__2472___4992.png
+  - partial_pcb/00001__1024__2472___824.png
+  - partial_pcb/00001__1024__3296___4120.png
+  - partial_pcb/00001__1024__4120___3296.png
+  - partial_pcb/00001__1024__5144___2472.png
+  - partial_pcb/00001__1024__5144___824.png
+  - partial_pcb/00001__1024__824___1648.png
+  - partial_pcb/00001__1024__824___3296.png
+  - partial_pcb/00001__1024__824___4992.png
+  - partial_pcb/00025__1024__3088___1648.png
+  - partial_pcb/00025__1024__3088___1984.png
+  - partial_pcb/00055__1024__3296___824.png
+  - partial_pcb/00055__1024__4944___824.png
+  - partial_pcb/00055__1024__5144___2736.png
+  - partial_pcb/00147__1024__2472___2736.png
+  - partial_pcb/00147__1024__3296___1648.png
+  - partial_pcb/00147__1024__4120___2736.png
+  - partial_pcb/00147__1024__5144___0.png
+  - partial_pcb/00147__1024__824___2472.png
+  - partial_pcb/PCBA_530.jpg
+  - partial_pcb/PCBA_540.jpg
+  - partial_pcb/PCBA_609.jpeg
+  - partial_pcb/PCBA_610.jpeg
+  - partial_pcb/PCBA_621.jpg
+  - partial_pcb/PCBA_622.jpg
+  - partial_pcb/vishnu-mohanan-vE6WEdZA6Vg-unsplash.jpg
+Physical boundary annotated not_visible: 12 images.
+Explicit board_boundary_outside_frame reason: 13 images.
+These are different annotation fields; the counts need not be identical.
+Paths tagged board_boundary_outside_frame:
+  - complete_pcb/00020__1024__1648___1648.png
+  - complete_pcb/PCBA_155.jpg
+  - complete_pcb/PCBA_172.jpg
+  - complete_pcb/PCBA_362.jpg
+  - complete_pcb/PCBA_519.jpg
+  - complete_pcb/PCBA_521.jpg
+  - complete_pcb/PCBA_532.jpg
+  - complete_pcb/umberto-jXd2FSvcRr8-unsplash.jpg
+  - partial_pcb/PCBA_530.jpg
+  - partial_pcb/PCBA_540.jpg
+  - partial_pcb/PCBA_609.jpeg
+  - partial_pcb/PCBA_610.jpeg
+  - partial_pcb/PCBA_622.jpg
+Boundary-not-visible paths:
+  - complete_pcb/00020__1024__1648___1648.png
+  - complete_pcb/PCBA_155.jpg
+  - complete_pcb/PCBA_172.jpg
+  - complete_pcb/PCBA_362.jpg
+  - complete_pcb/PCBA_519.jpg
+  - complete_pcb/PCBA_521.jpg
+  - complete_pcb/PCBA_532.jpg
+  - complete_pcb/umberto-jXd2FSvcRr8-unsplash.jpg
+  - partial_pcb/PCBA_540.jpg
+  - partial_pcb/PCBA_609.jpeg
+  - partial_pcb/PCBA_610.jpeg
+  - partial_pcb/PCBA_622.jpg
+Images in partial_pcb annotated pcb_fully_visible=yes: 3.
+Partial-folder whole-board/module paths:
+  - partial_pcb/ACM-109_Top.jpg
+  - partial_pcb/PCBA_179.jpg
+  - partial_pcb/PS2-SCPH39001-PSU.jpg
+
+6. INCONSISTENCIES AND LIMITATIONS
+The audit summary reports 45 PCB close-ups by counting close_up=yes in the two PCB
+folders. Requiring the separate human annotation pcb_visually_identifiable=yes gives
+43 actual PCB-identified close-ups; the other two flagged close-ups are PCBA_503.jpg
+and PCBA_500.jpg, both annotated pcb_visually_identifiable=no.
+The summary's 12 boundary-not-visible count agrees with the inventory. The separate
+board_boundary_outside_frame reason is counted independently; do not treat the fields
+as interchangeable.
+The audit summary notes twelve pre-existing paths moved from partial_pcb to complete_pcb
+in the worktree before the audit. This reconciliation preserves the current folder
+assignments and cannot determine the intended version-control baseline.
+Assembly/module and close-up flags are broad visual-review cues, not proof of a wrong
+category. A consistent written rule is needed for whether a whole assembly/module,
+cropped board, or close-up qualifies as complete_pcb.
+
+7. MUTUALLY EXCLUSIVE ACCOUNTING
+Potential label issues: 15.
+Other unresolved cases: 7.
+Other flagged rows without a specific recorded contradiction/uncertainty: 96.
+Rows not in ambiguous_images.csv: 15.
+Total accounted for: 133 of 133.
+The 118 flagged rows are already visually reviewed; the split above distinguishes
+possible conflicts and unresolved decisions from broad review cues.
+
+8. INTEGRITY
+All 133 original paths exist, match their inventory SHA-256, and remain in the folder
+matching their current category field. The script writes only the two CSVs and this
+report under runs/dataset_audit/reconciliation/; it does not alter source files or labels.

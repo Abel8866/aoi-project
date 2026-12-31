@@ -1,0 +1,40 @@
+PCB DATASET AND LABEL AUDIT
+
+SCOPE
+Images inventoried: 133
+Categories: complete_pcb, partial_pcb, non_pcb
+Unusable category excluded from the 133-image audit.
+Unreadable images: 0
+
+CATEGORY COUNTS
+complete_pcb: 84 (expected 84)
+partial_pcb: 30 (expected 30)
+non_pcb: 19 (expected 19)
+
+VISUAL REVIEW STATUS
+Manually reviewed image rows: 133/133
+Pending manual review: 0
+Ambiguous/manual-review rows: 118
+Manual-review rows by current folder:
+complete_pcb: 84
+partial_pcb: 30
+non_pcb: 4
+PCB visual-identification observations by folder:
+complete_pcb: yes=83, no=1, uncertain=0
+partial_pcb: yes=29, no=1, uncertain=0
+non_pcb: yes=0, no=17, uncertain=2
+Visual-review flags (overlapping counts):
+PCB close-ups: 45
+PCB boundary not visible: 12
+PCB completeness uncertain: 5
+multiple boards visible: 4
+PCB assemblies/modules: 112
+background difficult to distinguish: 42
+
+INTEGRITY
+Source file hashes unchanged during audit run: True
+Changed or missing source images: 0
+Category paths/counts unchanged during run: True
+Image dimensions, aspect ratio, byte size, and SHA-256 are calculated from file data. PCB visibility, completeness, boundary visibility, framing, background distinguishability, and ambiguity are manual visual judgments based on the category contact sheets. Values are categorical observations, not measurements or new ground-truth labels.
+No labels were inferred from OpenCV geometry. No source image was edited, moved, or renamed.
+The worktree already contained dataset path changes before this audit: twelve images appear as deleted under test_images/partial_pcb and untracked under test_images/complete_pcb. The audit used the current folders as provided and did not make those changes.

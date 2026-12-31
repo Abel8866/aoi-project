@@ -1,0 +1,88 @@
+V3 MULTI-FEATURE OFFLINE EXPERIMENT
+
+Input selected-candidate data: C:\Users\Admin\Documents\aoi-project\runs\advanced_pcb_feature_analysis\selected_candidate_features.csv
+Images in dataset report: 133
+Images with selected V2 candidate: 117
+Images without selected candidate: 16
+Invalid/missing feature measurements: 0
+Identifiable source groups: 116
+Grouped cross-validation folds: 5
+
+BASELINE CHECK
+Recomputed V2 baseline: TP=84, FP=33, TN=16, FN=0
+Expected V2 baseline: {'TP': 84, 'FP': 33, 'TN': 16, 'FN': 0}
+Baseline verified: yes
+
+FEATURE DEFINITIONS
+- normalized_perimeter = perimeter / processed-image diagonal.
+- perimeter_over_sqrt_contour_area = perimeter / sqrt(contour area); dimensionless and scale-normalized.
+- aspect_ratio = bounding-box width / bounding-box height.
+- solidity = contour area / convex hull area.
+- extent = contour area / bounding rectangle area.
+- Extent is identical to V2 rectangularity; they are aliases, not independent features.
+- Polygon vertex count uses approxPolyDP with epsilon = 2% of closed contour perimeter.
+
+VALIDATION DESIGN
+Deterministic 5-fold grouped cross-validation. Source groups are inferred from crop-tile source IDs and Top/Bottom/Front/Back filename pairs; remaining images use their normalized filename stem.
+Within each fold, thresholds are derived from complete-PCB selected-candidate values in the training folds only. Out-of-fold metrics are aggregated across all held-out folds.
+Rule retention levels are fixed at 80%, 85%, 90%, 95%, 100%; these are quantile policies, not hand-picked feature cutoffs.
+All rule decisions are conjunctive; the grid tests every non-empty feature subset and each retention level.
+
+EXPLORATORY FEATURE DISTRIBUTIONS
+Group | n | median | 10th percentile | 90th percentile
+complete_pcb_true_positive | area_ratio | n=84 | median=0.653351 | p10=0.244058 | p90=0.922725
+complete_pcb_true_positive | solidity | n=84 | median=0.900525 | p10=0.659976 | p90=0.98509
+complete_pcb_true_positive | extent | n=84 | median=0.847728 | p10=0.524748 | p90=0.968945
+complete_pcb_true_positive | aspect_ratio | n=84 | median=1.25366 | p10=0.589381 | p90=2.4289
+complete_pcb_true_positive | normalized_perimeter | n=84 | median=3.06019 | p10=1.83845 | p90=6.19501
+complete_pcb_true_positive | approx_polygon_vertex_count | n=84 | median=7.5 | p10=4 | p90=12
+partial_pcb_false_positive | area_ratio | n=22 | median=0.431552 | p10=0.245278 | p90=0.734297
+partial_pcb_false_positive | solidity | n=22 | median=0.55182 | p10=0.363797 | p90=0.755781
+partial_pcb_false_positive | extent | n=22 | median=0.468063 | p10=0.288301 | p90=0.734297
+partial_pcb_false_positive | aspect_ratio | n=22 | median=1 | p10=0.764562 | p90=1.36556
+partial_pcb_false_positive | normalized_perimeter | n=22 | median=6.53972 | p10=4.65045 | p90=10.2361
+partial_pcb_false_positive | approx_polygon_vertex_count | n=22 | median=11 | p10=8.1 | p90=12.9
+non_pcb_false_positive | area_ratio | n=11 | median=0.530765 | p10=0.307209 | p90=0.96249
+non_pcb_false_positive | solidity | n=11 | median=0.829657 | p10=0.448456 | p90=0.964721
+non_pcb_false_positive | extent | n=11 | median=0.601788 | p10=0.384173 | p90=0.96249
+non_pcb_false_positive | aspect_ratio | n=11 | median=1.59363 | p10=1.32884 | p90=1.77778
+non_pcb_false_positive | normalized_perimeter | n=11 | median=4.31673 | p10=3.08613 | p90=7.2173
+non_pcb_false_positive | approx_polygon_vertex_count | n=11 | median=6 | p10=4 | p90=9
+
+MISSING OR INVALID MEASUREMENTS
+- No missing individual-feature values among candidates.
+- No invalid measurement rows.
+
+CROSS-VALIDATED RULE RESULTS
+Rules tested: 155. Priority: highest OOF recall, lowest OOF FP, highest OOF F1.
+Rules preserving 100% OOF recall and reducing false positives: 0
+No tested rule meets both conditions on grouped out-of-fold predictions.
+
+Best configurations file contains the top-ranked OOF rules and, if present, every qualifying rule.
+Training-fit results are exploratory and are not generalization estimates. OOF results are internal grouped validation, not independent external validation.
+Feature dependence matters: solidity and extent can correlate with area and shape; extent is exactly V2 rectangularity. Conjunctive rules may therefore compound rather than provide independent evidence.
+Filename-based grouping is heuristic. Unrecognized shared image sources may not be grouped together; inspect the source_group column before relying on CV estimates.
+The same dataset informed feature exploration and rule definition. Grouped CV reduces source leakage but does not turn this experiment into independent validation.
+No rules are deployed or applied to the actual validator.
+
+CHARTS
+- solidity_by_group.png
+- extent_by_group.png
+- aspect_ratio_by_group.png
+- normalized_perimeter_by_group.png
+- area_ratio_by_group.png
+- approx_polygon_vertex_count_by_group.png
+- Individual charts compare complete PCB TP, partial PCB FP, and non-PCB FP.
+
+TOP GROUPED-VALIDATION CONFIGURATIONS
+rank | rule | feature set | OOF TP/FP/TN/FN | OOF recall | OOF F1
+1 | solidity__retain_100 | solidity | 83/31/18/1 | 98.81% | 83.84%
+2 | aspect_ratio__retain_100 | aspect_ratio | 83/33/16/1 | 98.81% | 83.00%
+3 | solidity+normalized_perimeter__retain_100 | solidity+normalized_perimeter | 82/26/23/2 | 97.62% | 85.42%
+4 | normalized_perimeter__retain_100 | normalized_perimeter | 82/27/22/2 | 97.62% | 84.97%
+5 | extent__retain_100 | extent | 82/30/19/2 | 97.62% | 83.67%
+6 | solidity+extent__retain_100 | solidity+extent | 82/30/19/2 | 97.62% | 83.67%
+7 | solidity+aspect_ratio__retain_100 | solidity+aspect_ratio | 82/31/18/2 | 97.62% | 83.25%
+8 | area_ratio__retain_100 | area_ratio | 82/33/16/2 | 97.62% | 82.41%
+9 | extent+normalized_perimeter__retain_100 | extent+normalized_perimeter | 81/25/24/3 | 96.43% | 85.26%
+10 | solidity+extent+normalized_perimeter__retain_100 | solidity+extent+normalized_perimeter | 81/25/24/3 | 96.43% | 85.26%

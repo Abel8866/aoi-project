@@ -1,0 +1,7 @@
+group,category,expected_candidate,total_images,readable_images,unreadable_images,correct_predictions,incorrect_predictions,candidate_detections,candidate_detection_rate_percent,average_largest_contour_area_ratio,average_largest_contour_rectangularity,average_candidate_area_ratio,average_candidate_rectangularity,average_candidate_bbox_coverage_percent,candidate_touches_any_boundary_percent,candidate_touches_left_boundary_percent,candidate_touches_top_boundary_percent,candidate_touches_right_boundary_percent,candidate_touches_bottom_boundary_percent
+complete_pcb_correctly_detected,complete_pcb,True,84,84,0,84,0,84,100.0,0.6339653192280205,0.7897059471927269,0.6339653192280205,0.7897059471927269,80.02335386386294,65.47619047619048,53.57142857142857,57.14285714285714,60.71428571428571,54.761904761904766
+complete_pcb_false_negative,complete_pcb,True,0,0,0,0,0,0,,,,,,,,,,,
+partial_pcb_false_positive,partial_pcb,False,22,22,0,0,22,22,100.0,0.43606021122390237,0.49250933035102007,0.43606021122390237,0.49250933035102007,86.78286437423141,100.0,100.0,81.81818181818183,72.72727272727273,72.72727272727273
+partial_pcb_correctly_rejected,partial_pcb,False,8,8,0,8,0,0,0.0,0.17360540290046164,0.3875359007317874,,,,,,,,
+non_pcb_false_positive,non_pcb,False,11,11,0,0,11,11,100.0,0.5989533063174872,0.6639041977337953,0.5989533063174872,0.6639041977337953,88.12661275470398,100.0,72.72727272727273,72.72727272727273,90.9090909090909,90.9090909090909
+non_pcb_correctly_rejected,non_pcb,False,8,8,0,8,0,0,0.0,0.16144143641409267,0.3210577435968292,,,,,,,,

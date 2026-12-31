@@ -1,0 +1,62 @@
+V2 VS V3 SOLIDITY-RETENTION ERROR ANALYSIS
+
+V3 rule: solidity__retain_95
+Selected-candidate source: C:\Users\Admin\Documents\aoi-project\runs\advanced_pcb_feature_analysis\selected_candidate_features.csv
+Rule results source: C:\Users\Admin\Documents\aoi-project\runs\v3_multifeature_experiment\multifeature_rule_results.csv
+Per-image rows analyzed: 133
+Filename-derived source groups: 116
+
+VALIDATION
+Reproduced V2 confusion matrix: {'TP': 84, 'FP': 33, 'TN': 16, 'FN': 0}
+Expected V2 confusion matrix: {'TP': 84, 'FP': 33, 'TN': 16, 'FN': 0}
+Reproduced V3 OOF confusion matrix: {'TP': 79, 'FP': 16, 'TN': 33, 'FN': 5}
+Expected V3 OOF confusion matrix: {'TP': 79, 'FP': 16, 'TN': 33, 'FN': 5}
+Stored rule row agrees with reproduced OOF metrics: yes
+Prediction reconstruction method: exact deterministic grouped fold allocator and training-fold-only 95th-retention solidity threshold from tests/evaluate_v3_multifeature.py. No global full-data threshold was used to create OOF predictions.
+
+SOLIDITY THRESHOLD BY HELD-OUT FOLD
+fold 1: 0.62724754
+fold 2: 0.61766804
+fold 3: 0.62689390
+fold 4: 0.62303925
+fold 5: 0.61766804
+
+IMAGE GROUP COUNTS
+Group | Observed | Requested
+Complete PCB false negatives under V3 | 5 | 5
+V2 false positives eliminated by V3 | 17 | 17
+False positives remaining under V3 | 16 | 16
+Negative images already correctly rejected by V2 | 16 | 16
+Complete PCB true positives under V3 | 79 | 79
+
+FALSE NEGATIVES VS CORRECTLY ACCEPTED COMPLETE PCBS
+Group comparison: V3 false negatives vs V3 true positives
+feature | FN n | FN mean | FN median | FN population SD | FN min..max | TP n | TP mean | TP median | TP population SD | TP min..max | range overlap
+Selected contour area ratio | 5 | 0.3816 | 0.4982 | 0.1596 | 0.1493..0.5231 | 79 | 0.6499 | 0.7112 | 0.2518 | 0.1373..0.9702 | 0.4488
+Solidity | 5 | 0.5101 | 0.5689 | 0.1446 | 0.2319..0.6223 | 79 | 0.8837 | 0.9202 | 0.1031 | 0.6248..0.9975 | 0.0000
+Extent | 5 | 0.4722 | 0.5093 | 0.1273 | 0.2283..0.6024 | 79 | 0.8098 | 0.8660 | 0.1530 | 0.4048..0.9897 | 0.2596
+Aspect ratio | 5 | 1.5474 | 1.0000 | 1.4487 | 0.5872..4.4142 | 79 | 1.4021 | 1.3174 | 0.8378 | 0.4492..5.3125 | 0.7869
+Normalized perimeter | 5 | 6.6468 | 7.6701 | 2.0162 | 2.6654..8.1171 | 79 | 3.4233 | 3.0320 | 1.4691 | 1.4278..8.3185 | 0.7912
+Bounding-box coverage (%) | 5 | 84.9557 | 100.0000 | 30.0885 | 24.7787..100.0000 | 79 | 79.7112 | 93.8976 | 25.9101 | 16.4513..100.0000 | 0.9003
+Boundaries touched | 5 | 3.2000 | 4.0000 | 1.6000 | 0.0000..4.0000 | 79 | 2.2025 | 3.0000 | 1.8028 | 0.0000..4.0000 | 1.0000
+
+FALSE-NEGATIVE IMAGE DETAILS
+- 00020__1024__1648___1648.png | fold=3 | solidity=0.6157 | fold cutoff=0.6269 | extent=0.5231 | area ratio=0.5231 | aspect=1.0000 | normalized perimeter=7.6701
+- pcb-vision-48.png | fold=1 | solidity=0.6223 | fold cutoff=0.6272 | extent=0.6024 | area ratio=0.1493 | aspect=4.4142 | normalized perimeter=2.6654
+- PCBA_27.jpg | fold=1 | solidity=0.5689 | fold cutoff=0.6272 | extent=0.4982 | area ratio=0.4982 | aspect=0.5872 | normalized perimeter=7.6715
+- PCBA_527.jpg | fold=4 | solidity=0.5115 | fold cutoff=0.6230 | extent=0.5093 | area ratio=0.5093 | aspect=1.1224 | normalized perimeter=7.1099
+- PCBA_79.jpg | fold=3 | solidity=0.2319 | fold cutoff=0.6269 | extent=0.2283 | area ratio=0.2283 | aspect=0.6134 | normalized perimeter=8.1171
+
+VISUAL REVIEW
+At contact-sheet scale, all five false-negative source images visibly contain PCB-like assemblies, but their compositions differ: one is a narrow horizontal subject, while the others are compact or portrait-oriented boards. The sheet does not show one consistent missing-board pattern.
+Geometry confirms 4/5 selected boxes touch all four image boundaries and 4/5 cover at least 99.999% of the image; the remaining candidate is isolated (coverage=24.78%). Boundary-touch counts: 0 edges: 1 image(s), 4 edges: 4 image(s). This makes border/background merging a plausible explanation for the full-frame cases, but does not prove it. The contact sheet has no contour overlay, so it cannot confirm irregular board boundaries, missing portions, or exactly where edge extraction merged the board with its background.
+All five had a selected V2 candidate; these are not V2 contour-absence errors. V3 rejected each because its selected-candidate solidity fell below that fold's training-only cutoff. Solidity deficits (cutoff minus measured solidity) range from 0.0050 to 0.3950; two cases are close to their fold cutoffs. Candidate solidity separates these five from accepted complete PCBs in this sample (FN max=0.6223, TP min=0.6248), but this observed gap is not evidence of generalization.
+Visual observations are limited to the displayed source thumbnails. Confirming background merging or contour extraction failure requires full-resolution edge/contour overlays for these images; occlusion and missing PCB portions are not established by this analysis.
+
+LIMITATIONS
+V3 out-of-fold predictions were not stored per image in the original experiment output. They were regenerated by replaying the exact source-script fold assignment and fold-specific training quantiles, then checked against the stored aggregate rule row and requested confusion matrix.
+Fold grouping relies on the experiment's filename heuristics; shared provenance not encoded in filenames may remain split.
+Numerical separation does not prove a feature causes classification errors or generalizes beyond this dataset.
+No thresholds or production code were changed.
+
+Missing source image files: 0

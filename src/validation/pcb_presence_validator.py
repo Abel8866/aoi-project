@@ -6,9 +6,9 @@ class PCBPresenceValidator:
 
     def __init__(
         self,
-        min_area_ratio=0.15,
-        max_area_ratio=0.95,
-        min_rectangularity=0.50
+        min_area_ratio=0.13,
+        max_area_ratio=0.98,
+        min_rectangularity=0.20
     ):
 
         self.min_area_ratio = min_area_ratio

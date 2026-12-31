@@ -1,0 +1,137 @@
+V2 FALSE-POSITIVE GEOMETRIC ANALYSIS
+
+Input directory: C:\Users\Admin\Documents\aoi-project\runs\evaluation_v2_20261230_204736\false_positive
+Readable images analyzed: 33
+Images with a V2-eligible candidate: 33
+Unreadable images: 0
+Missing category folders: 0
+
+Images by source category:
+  partial_pcb: 22
+  non_pcb: 11
+
+Likely geometric failure patterns (overlapping indicators):
+  Boundary-touching candidate: candidate bbox reaches any image edge.
+  Near-boundary candidate: nearest bbox-to-edge distance is 1-5 px.
+  Broad bbox coverage: candidate bounding box covers at least 70% of the image.
+  Large contour: candidate contour area ratio is at least 50%.
+  Low rectangularity: candidate rectangularity is below 0.35.
+  Many competing contours: at least 10 external contours were found.
+
+Boundary-touching candidate: 33
+  [non_pcb] non_pcb/chirayu-trivedi-twOIx6I35tk-unsplash.jpg
+  [non_pcb] non_pcb/deva-darshan-Jt9syHEhrPE-unsplash.jpg
+  [non_pcb] non_pcb/gareth-david-krP9Mhe-vzc-unsplash.jpg
+  [non_pcb] non_pcb/jay-zhang-ZByWaPXD2fU-unsplash.jpg
+  [non_pcb] non_pcb/kenrick-baksh-Wm8opOd-MDE-unsplash.jpg
+  [non_pcb] non_pcb/laura-ockel-UQ2Fw_9oApU-unsplash.jpg
+  [non_pcb] non_pcb/maxence-pira-7hR3FrFs4Q0-unsplash.jpg
+  [non_pcb] non_pcb/nina-mercado-ygl027z_Iw0-unsplash.jpg
+  [non_pcb] non_pcb/roberto-sorin-ZZ3qxWFZNRg-unsplash.jpg
+  [non_pcb] non_pcb/rod-long-adfiN5E_RP0-unsplash.jpg
+  [non_pcb] non_pcb/tahamie-farooqui-sMpQT_AZStQ-unsplash.jpg
+  [partial_pcb] partial_pcb/00001__1024__2472___4992.png
+  [partial_pcb] partial_pcb/00001__1024__2472___824.png
+  [partial_pcb] partial_pcb/00001__1024__3296___4120.png
+  [partial_pcb] partial_pcb/00001__1024__4120___3296.png
+  [partial_pcb] partial_pcb/00001__1024__5144___2472.png
+  [partial_pcb] partial_pcb/00001__1024__5144___824.png
+  [partial_pcb] partial_pcb/00001__1024__824___1648.png
+  [partial_pcb] partial_pcb/00001__1024__824___3296.png
+  [partial_pcb] partial_pcb/00001__1024__824___4992.png
+  [partial_pcb] partial_pcb/00025__1024__3088___1648.png
+  [partial_pcb] partial_pcb/00025__1024__3088___1984.png
+  [partial_pcb] partial_pcb/00055__1024__3296___824.png
+  [partial_pcb] partial_pcb/00055__1024__5144___2736.png
+  [partial_pcb] partial_pcb/00147__1024__5144___0.png
+  [partial_pcb] partial_pcb/PCBA_179.jpg
+  [partial_pcb] partial_pcb/PCBA_530.jpg
+  [partial_pcb] partial_pcb/PCBA_540.jpg
+  [partial_pcb] partial_pcb/PCBA_609.jpeg
+  [partial_pcb] partial_pcb/PCBA_610.jpeg
+  [partial_pcb] partial_pcb/PCBA_621.jpg
+  [partial_pcb] partial_pcb/PCBA_622.jpg
+  [partial_pcb] partial_pcb/vishnu-mohanan-vE6WEdZA6Vg-unsplash.jpg
+
+Near-boundary candidate (1-5 px): 0
+  None
+
+Broad bbox coverage (>=70%): 27
+  [non_pcb] non_pcb/chirayu-trivedi-twOIx6I35tk-unsplash.jpg
+  [non_pcb] non_pcb/deva-darshan-Jt9syHEhrPE-unsplash.jpg
+  [non_pcb] non_pcb/gareth-david-krP9Mhe-vzc-unsplash.jpg
+  [non_pcb] non_pcb/jay-zhang-ZByWaPXD2fU-unsplash.jpg
+  [non_pcb] non_pcb/kenrick-baksh-Wm8opOd-MDE-unsplash.jpg
+  [non_pcb] non_pcb/maxence-pira-7hR3FrFs4Q0-unsplash.jpg
+  [non_pcb] non_pcb/nina-mercado-ygl027z_Iw0-unsplash.jpg
+  [non_pcb] non_pcb/roberto-sorin-ZZ3qxWFZNRg-unsplash.jpg
+  [non_pcb] non_pcb/rod-long-adfiN5E_RP0-unsplash.jpg
+  [non_pcb] non_pcb/tahamie-farooqui-sMpQT_AZStQ-unsplash.jpg
+  [partial_pcb] partial_pcb/00001__1024__2472___824.png
+  [partial_pcb] partial_pcb/00001__1024__3296___4120.png
+  [partial_pcb] partial_pcb/00001__1024__4120___3296.png
+  [partial_pcb] partial_pcb/00001__1024__5144___2472.png
+  [partial_pcb] partial_pcb/00001__1024__5144___824.png
+  [partial_pcb] partial_pcb/00001__1024__824___1648.png
+  [partial_pcb] partial_pcb/00001__1024__824___3296.png
+  [partial_pcb] partial_pcb/00001__1024__824___4992.png
+  [partial_pcb] partial_pcb/00055__1024__5144___2736.png
+  [partial_pcb] partial_pcb/00147__1024__5144___0.png
+  [partial_pcb] partial_pcb/PCBA_179.jpg
+  [partial_pcb] partial_pcb/PCBA_540.jpg
+  [partial_pcb] partial_pcb/PCBA_609.jpeg
+  [partial_pcb] partial_pcb/PCBA_610.jpeg
+  [partial_pcb] partial_pcb/PCBA_621.jpg
+  [partial_pcb] partial_pcb/PCBA_622.jpg
+  [partial_pcb] partial_pcb/vishnu-mohanan-vE6WEdZA6Vg-unsplash.jpg
+
+Large contour area ratio (>=50%): 13
+  [non_pcb] non_pcb/chirayu-trivedi-twOIx6I35tk-unsplash.jpg
+  [non_pcb] non_pcb/deva-darshan-Jt9syHEhrPE-unsplash.jpg
+  [non_pcb] non_pcb/gareth-david-krP9Mhe-vzc-unsplash.jpg
+  [non_pcb] non_pcb/kenrick-baksh-Wm8opOd-MDE-unsplash.jpg
+  [non_pcb] non_pcb/roberto-sorin-ZZ3qxWFZNRg-unsplash.jpg
+  [non_pcb] non_pcb/tahamie-farooqui-sMpQT_AZStQ-unsplash.jpg
+  [partial_pcb] partial_pcb/00001__1024__2472___824.png
+  [partial_pcb] partial_pcb/00001__1024__824___4992.png
+  [partial_pcb] partial_pcb/PCBA_540.jpg
+  [partial_pcb] partial_pcb/PCBA_610.jpeg
+  [partial_pcb] partial_pcb/PCBA_621.jpg
+  [partial_pcb] partial_pcb/PCBA_622.jpg
+  [partial_pcb] partial_pcb/vishnu-mohanan-vE6WEdZA6Vg-unsplash.jpg
+
+Low rectangularity (<0.35): 6
+  [partial_pcb] partial_pcb/00001__1024__3296___4120.png
+  [partial_pcb] partial_pcb/00001__1024__824___1648.png
+  [partial_pcb] partial_pcb/00001__1024__824___3296.png
+  [partial_pcb] partial_pcb/00025__1024__3088___1984.png
+  [partial_pcb] partial_pcb/00055__1024__5144___2736.png
+  [partial_pcb] partial_pcb/00147__1024__5144___0.png
+
+Many external contours (>=10): 23
+  [non_pcb] non_pcb/deva-darshan-Jt9syHEhrPE-unsplash.jpg
+  [non_pcb] non_pcb/laura-ockel-UQ2Fw_9oApU-unsplash.jpg
+  [non_pcb] non_pcb/maxence-pira-7hR3FrFs4Q0-unsplash.jpg
+  [non_pcb] non_pcb/nina-mercado-ygl027z_Iw0-unsplash.jpg
+  [non_pcb] non_pcb/roberto-sorin-ZZ3qxWFZNRg-unsplash.jpg
+  [non_pcb] non_pcb/rod-long-adfiN5E_RP0-unsplash.jpg
+  [partial_pcb] partial_pcb/00001__1024__2472___4992.png
+  [partial_pcb] partial_pcb/00001__1024__2472___824.png
+  [partial_pcb] partial_pcb/00001__1024__3296___4120.png
+  [partial_pcb] partial_pcb/00001__1024__4120___3296.png
+  [partial_pcb] partial_pcb/00001__1024__5144___2472.png
+  [partial_pcb] partial_pcb/00001__1024__5144___824.png
+  [partial_pcb] partial_pcb/00001__1024__824___1648.png
+  [partial_pcb] partial_pcb/00001__1024__824___3296.png
+  [partial_pcb] partial_pcb/00001__1024__824___4992.png
+  [partial_pcb] partial_pcb/00025__1024__3088___1648.png
+  [partial_pcb] partial_pcb/00025__1024__3088___1984.png
+  [partial_pcb] partial_pcb/00055__1024__3296___824.png
+  [partial_pcb] partial_pcb/00055__1024__5144___2736.png
+  [partial_pcb] partial_pcb/00147__1024__5144___0.png
+  [partial_pcb] partial_pcb/PCBA_609.jpeg
+  [partial_pcb] partial_pcb/PCBA_610.jpeg
+  [partial_pcb] partial_pcb/vishnu-mohanan-vE6WEdZA6Vg-unsplash.jpg
+
+These pattern labels are measurement-based investigation clues, not causal diagnoses.
+Pattern counts can overlap; distances are measured on the validator's processed image.

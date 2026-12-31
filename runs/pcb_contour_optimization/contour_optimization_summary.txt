@@ -1,0 +1,98 @@
+PCB CONTOUR-LEVEL THRESHOLD OPTIMIZATION
+
+Dataset directory: C:\Users\Admin\Documents\aoi-project\test_images
+Labels: complete_pcb=True; partial_pcb=False; non_pcb=False.
+The unusable category is excluded.
+Readable images: 133
+Unreadable images: 0
+Missing category folders: 0
+External contour records: 1315
+
+BASELINE REPRODUCTION
+V2 thresholds: min_area_ratio=0.13, max_area_ratio=0.98, min_rectangularity=0.20
+Expected baseline: TP=84, FP=33 (partial=22, non-PCB=11), TN=16, FN=0
+Actual validator: TP=84, FP=33 (partial=22, non-PCB=11), TN=16, FN=0, accuracy=75.19%, precision=71.79%, recall=100.00%, specificity=32.65%, F1=83.58%
+Contour simulation: TP=84, FP=33 (partial=22, non-PCB=11), TN=16, FN=0, accuracy=75.19%, precision=71.79%, recall=100.00%, specificity=32.65%, F1=83.58%
+Baseline verified: yes
+Prediction disagreements: 0
+Selected-candidate disagreements: 0
+
+CONTOUR DIAGNOSTICS
+Images with no external contours: 0
+Images with no qualifying contour under V2: 16
+Contour-count distribution (contours per image: image count):
+  1: 47
+  2: 18
+  3: 7
+  4: 5
+  5: 5
+  6: 3
+  7: 3
+  9: 2
+  11: 3
+  12: 3
+  13: 1
+  15: 1
+  16: 2
+  17: 3
+  18: 1
+  19: 1
+  20: 2
+  21: 2
+  22: 1
+  23: 6
+  24: 1
+  25: 1
+  26: 2
+  28: 1
+  29: 2
+  30: 1
+  31: 1
+  32: 1
+  33: 1
+  38: 1
+  39: 1
+  43: 1
+  47: 1
+  54: 1
+  116: 1
+No external contours image paths:
+  None
+No qualifying contour under V2 image paths:
+  partial_pcb/00055__1024__4944___824.png
+  partial_pcb/00147__1024__2472___2736.png
+  partial_pcb/00147__1024__3296___1648.png
+  partial_pcb/00147__1024__4120___2736.png
+  partial_pcb/00147__1024__824___2472.png
+  partial_pcb/ACM-109_Top.jpg
+  partial_pcb/PCBA_500.jpg
+  partial_pcb/PS2-SCPH39001-PSU.jpg
+  non_pcb/3dvisu-A4MkgsyXt1Q-unsplash.jpg
+  non_pcb/engin-akyurt-HEMIBJ8QQuA-unsplash.jpg
+  non_pcb/giorgio-trovato-bYhDEWgqYLM-unsplash.jpg
+  non_pcb/logan-voss-DPbrB2EbSDM-unsplash.jpg
+  non_pcb/lucas-george-wendt-ddPQgDMEIpw-unsplash.jpg
+  non_pcb/scott-rodgerson-PSpf_XgOM5w-unsplash.jpg
+  non_pcb/screencapture-localhost-8501-2026-12-29-14_03_11.png
+  non_pcb/tekton-jlY6nV_STIw-unsplash.jpg
+
+THRESHOLD OPTIMIZATION
+Combined configurations tested: 80
+Ranking: highest recall, then lowest false-positive count, then highest F1-score.
+Configurations preserving 100% recall and reducing false positives: 0
+No tested configuration reduces false positives while preserving 100% recall.
+Top ranked configurations:
+rank | min area | min rectangularity | TP | FP (partial/non-PCB) | TN | FN | recall | F1
+1 | 0.13 | 0.20 | 84 | 33 (22/11) | 16 | 0 | 100.00% | 83.58%
+2 | 0.13 | 0.40 | 83 | 25 (16/9) | 24 | 1 | 98.81% | 86.46%
+3 | 0.13 | 0.35 | 83 | 27 (16/11) | 22 | 1 | 98.81% | 85.57%
+4 | 0.13 | 0.30 | 83 | 30 (19/11) | 19 | 1 | 98.81% | 84.26%
+5 | 0.13 | 0.25 | 83 | 33 (22/11) | 16 | 1 | 98.81% | 83.00%
+6 | 0.13 | 0.45 | 82 | 21 (13/8) | 28 | 2 | 97.62% | 87.70%
+7 | 0.13 | 0.50 | 78 | 17 (9/8) | 32 | 6 | 92.86% | 87.15%
+8 | 0.20 | 0.20 | 77 | 31 (20/11) | 18 | 7 | 91.67% | 80.21%
+9 | 0.20 | 0.40 | 76 | 24 (15/9) | 25 | 8 | 90.48% | 82.61%
+10 | 0.20 | 0.35 | 76 | 26 (15/11) | 23 | 8 | 90.48% | 81.72%
+
+The threshold sweep is an offline experiment on this evaluation dataset; it does not prove generalization to unseen images.
+No optimized thresholds are applied to the validator.

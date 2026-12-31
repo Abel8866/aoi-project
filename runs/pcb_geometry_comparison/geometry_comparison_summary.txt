@@ -1,0 +1,26 @@
+PCB GEOMETRY COMPARISON
+
+Dataset directory: C:\Users\Admin\Documents\aoi-project\test_images
+Expected labels: complete_pcb=True; partial_pcb=False; non_pcb=False.
+The unusable category is excluded.
+Candidate bbox coordinates and boundary distances use processed-image pixels.
+
+CATEGORY STATISTICS
+category | total | readable | unreadable | correct | incorrect | detection % | avg candidate area ratio | avg rectangularity | avg bbox coverage % | touches any boundary %
+complete_pcb | 84 | 84 | 0 | 84 | 0 | 100.00 | 0.63 | 0.79 | 80.02 | 65.48%
+partial_pcb | 30 | 30 | 0 | 8 | 22 | 73.33 | 0.44 | 0.49 | 86.78 | 100.00%
+non_pcb | 19 | 19 | 0 | 8 | 11 | 57.89 | 0.60 | 0.66 | 88.13 | 100.00%
+
+PREDICTION-GROUP COMPARISON
+group | n readable | avg largest area ratio | avg largest rectangularity | avg candidate area ratio | avg candidate rectangularity | avg bbox coverage % | touches any boundary %
+complete_pcb_correctly_detected | 84 | 0.63 | 0.79 | 0.63 | 0.79 | 80.02 | 65.48%
+complete_pcb_false_negative | 0 | n/a | n/a | n/a | n/a | n/a | n/a
+partial_pcb_false_positive | 22 | 0.44 | 0.49 | 0.44 | 0.49 | 86.78 | 100.00%
+partial_pcb_correctly_rejected | 8 | 0.17 | 0.39 | n/a | n/a | n/a | n/a
+non_pcb_false_positive | 11 | 0.60 | 0.66 | 0.60 | 0.66 | 88.13 | 100.00%
+non_pcb_correctly_rejected | 8 | 0.16 | 0.32 | n/a | n/a | n/a | n/a
+
+Interpretation notes:
+- Candidate averages include only images where V2 found a candidate.
+- Boundary-contact rates are descriptive and do not imply an incorrect prediction.
+- Missing or unreadable images are excluded from prediction rates and measurement averages.

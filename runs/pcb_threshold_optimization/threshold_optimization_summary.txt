@@ -1,0 +1,43 @@
+PCB PRESENCE THRESHOLD OPTIMIZATION
+
+Input CSV: C:\Users\Admin\Documents\aoi-project\runs\pcb_geometry_comparison\all_images_geometry.csv
+Thresholds are evaluated on individual image records, not group averages.
+Usable analyzed images: 133
+Skipped unreadable images: 0
+Skipped unusable images: 0
+Maximum area ratio held constant: 0.98
+
+EXPERIMENTS
+A1 minimum-area sweep: 0.13, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50 (8 configurations)
+A2 minimum-rectangularity sweep: 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65 (10 configurations)
+B combined sweep: 80 area/rectangularity combinations
+Total result rows: 98
+
+V2 BASELINE
+Reference confusion matrix: TP=84, FP=33, TN=16, FN=0
+Recomputed from CSV at min_area_ratio=0.13 and min_rectangularity=0.20: TP=84, FP=33 (partial=22, non-PCB=11), TN=16, FN=0, recall=100.00%, precision=71.79%, F1=83.58%
+CSV baseline matches reference: yes
+
+QUALIFYING CONFIGURATIONS
+A configuration qualifies only if it keeps 100% recall and reduces total false positives below 33.
+Number of qualifying tested rows: 0
+No tested configuration met both requirements.
+Top ranked tested configurations (same ranking order):
+rank | experiment | min area | min rectangularity | results
+1 | combined | 0.13 | 0.20 | TP=84, FP=33 (partial=22, non-PCB=11), TN=16, FN=0, recall=100.00%, precision=71.79%, F1=83.58%
+2 | individual_min_area | 0.13 | 0.20 | TP=84, FP=33 (partial=22, non-PCB=11), TN=16, FN=0, recall=100.00%, precision=71.79%, F1=83.58%
+3 | individual_min_rectangularity | 0.13 | 0.20 | TP=84, FP=33 (partial=22, non-PCB=11), TN=16, FN=0, recall=100.00%, precision=71.79%, F1=83.58%
+4 | combined | 0.13 | 0.40 | TP=83, FP=25 (partial=16, non-PCB=9), TN=24, FN=1, recall=98.81%, precision=76.85%, F1=86.46%
+5 | individual_min_rectangularity | 0.13 | 0.40 | TP=83, FP=25 (partial=16, non-PCB=9), TN=24, FN=1, recall=98.81%, precision=76.85%, F1=86.46%
+6 | combined | 0.13 | 0.35 | TP=83, FP=27 (partial=16, non-PCB=11), TN=22, FN=1, recall=98.81%, precision=75.45%, F1=85.57%
+7 | individual_min_rectangularity | 0.13 | 0.35 | TP=83, FP=27 (partial=16, non-PCB=11), TN=22, FN=1, recall=98.81%, precision=75.45%, F1=85.57%
+8 | combined | 0.13 | 0.30 | TP=83, FP=30 (partial=19, non-PCB=11), TN=19, FN=1, recall=98.81%, precision=73.45%, F1=84.26%
+9 | individual_min_rectangularity | 0.13 | 0.30 | TP=83, FP=30 (partial=19, non-PCB=11), TN=19, FN=1, recall=98.81%, precision=73.45%, F1=84.26%
+10 | combined | 0.13 | 0.25 | TP=83, FP=33 (partial=22, non-PCB=11), TN=16, FN=1, recall=98.81%, precision=71.55%, F1=83.00%
+
+TRADE-OFFS AND LIMITATIONS
+- Higher minimum thresholds can reject false-positive candidates, but may also reject complete-PCB candidates and reduce recall.
+- Ranking prioritizes recall, then fewer total false positives, then F1-score; accuracy alone is not used to select configurations.
+- The input CSV stores only each image's V2-selected candidate, not measurements for every contour. This sweep retests that stored candidate against each threshold; it cannot model fallback to another contour if the stored candidate fails a stricter threshold.
+- Images with no V2 candidate remain rejected; no candidate measurements are inferred for them.
+- These are experiments on the current evaluation dataset, not evidence of generalization to unseen PCB images. No thresholds are applied to the validator.

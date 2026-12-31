@@ -1,0 +1,92 @@
+ADVANCED PCB GEOMETRIC FEATURE ANALYSIS
+
+Source contour report: C:\Users\Admin\Documents\aoi-project\runs\pcb_contour_optimization\all_contours.csv
+Source image report: C:\Users\Admin\Documents\aoi-project\runs\pcb_contour_optimization\image_processing.csv
+Contour coordinates and bounding boxes use processed_image_pixels.
+Preprocessing: V2 resize, grayscale, 5x5 Gaussian blur, Canny(50,150), 11x11 rectangular closing (2 iterations), RETR_EXTERNAL.
+V2 baseline selection: largest positive-area contour with area ratio 0.13-0.98 and rectangularity >=0.20.
+Polygon approximation: cv2.approxPolyDP epsilon is 2% of closed contour perimeter.
+
+DATA AND SELECTION CHECKS
+Images in image report: 133
+Readable images reprocessed: 133
+External contours reprocessed: 1315
+Unreadable images: 0
+Images with no external contours: 0
+Images without a V2-selected candidate: 16
+Source/reprocessing integrity issues: 0
+Images without a selected candidate:
+  partial_pcb/00055__1024__4944___824.png
+  partial_pcb/00147__1024__2472___2736.png
+  partial_pcb/00147__1024__3296___1648.png
+  partial_pcb/00147__1024__4120___2736.png
+  partial_pcb/00147__1024__824___2472.png
+  partial_pcb/ACM-109_Top.jpg
+  partial_pcb/PCBA_500.jpg
+  partial_pcb/PS2-SCPH39001-PSU.jpg
+  non_pcb/3dvisu-A4MkgsyXt1Q-unsplash.jpg
+  non_pcb/engin-akyurt-HEMIBJ8QQuA-unsplash.jpg
+  non_pcb/giorgio-trovato-bYhDEWgqYLM-unsplash.jpg
+  non_pcb/logan-voss-DPbrB2EbSDM-unsplash.jpg
+  non_pcb/lucas-george-wendt-ddPQgDMEIpw-unsplash.jpg
+  non_pcb/scott-rodgerson-PSpf_XgOM5w-unsplash.jpg
+  non_pcb/screencapture-localhost-8501-2026-12-29-14_03_11.png
+  non_pcb/tekton-jlY6nV_STIw-unsplash.jpg
+Reprocessed contour geometry and selected candidates match the saved verified V2 reports.
+
+SELECTED-CANDIDATE GROUPS
+group | images | selected candidates | no candidate
+complete_pcb_correctly_detected | 84 | 84 | 0
+partial_pcb_false_positive | 22 | 22 | 0
+non_pcb_false_positive | 11 | 11 | 0
+partial_pcb_correctly_rejected | 8 | 0 | 8
+non_pcb_correctly_rejected | 8 | 0 | 8
+complete_pcb_false_negative | 0 | 0 | 0
+
+FEATURE DISCRIMINATION (DESCRIPTIVE)
+Ranked by absolute Cliff's delta, then min-max range overlap. Delta compares the first group against the second; range overlap is interval overlap divided by the union span.
+These are exploratory descriptive contrasts, not statistical proof or deployment criteria.
+
+complete_pcb_correctly_detected vs partial_pcb_false_positive
+feature | n(first/second) | median(first/second) | median delta | Cliff's delta | range overlap
+solidity | 84/22 | 0.9005/0.5518 | 0.3487 | 0.8301 | 0.8179
+extent | 84/22 | 0.8477/0.4681 | 0.3797 | 0.7619 | 0.8234
+rectangularity | 84/22 | 0.8477/0.4681 | 0.3797 | 0.7619 | 0.8234
+perimeter | 84/22 | 3670.8915/9474.7039 | -5803.8124 | -0.6634 | 0.6606
+approx_polygon_vertex_count | 84/22 | 7.5000/11.0000 | -3.5000 | -0.4751 | 0.8462
+normalized_distance_left | 84/22 | 0.0000/0.0000 | 0.0000 | 0.4643 | 0.0000
+area_ratio | 84/22 | 0.6534/0.4316 | 0.2218 | 0.4470 | 0.8633
+boundaries_touched | 84/22 | 3.0000/3.5000 | -0.5000 | -0.2408 | 0.7500
+
+complete_pcb_correctly_detected vs non_pcb_false_positive
+feature | n(first/second) | median(first/second) | median delta | Cliff's delta | range overlap
+perimeter | 84/11 | 3670.8915/6433.6777 | -2762.7863 | -0.7078 | 0.3703
+aspect_ratio | 84/11 | 1.2537/1.5936 | -0.3400 | -0.4351 | 0.3650
+normalized_distance_bottom | 84/11 | 0.0000/0.0000 | 0.0000 | 0.3398 | 0.3645
+normalized_distance_right | 84/11 | 0.0000/0.0000 | 0.0000 | 0.3377 | 0.0462
+contour_area | 84/11 | 363327.7500/501891.0000 | -138563.2500 | -0.3030 | 0.5462
+extent | 84/11 | 0.8477/0.6018 | 0.2459 | 0.2965 | 0.8009
+rectangularity | 84/11 | 0.8477/0.6018 | 0.2459 | 0.2965 | 0.8009
+approx_polygon_vertex_count | 84/11 | 7.5000/6.0000 | 1.5000 | 0.2814 | 0.5000
+
+FEATURE DEFINITIONS
+- Aspect ratio = bounding-box width / bounding-box height.
+- Solidity = contour area / convex hull area.
+- Extent = contour area / bounding rectangle area.
+- Bounding-box coverage = bounding rectangle area / image area (percentage); it is not extent.
+- Convex hull area ratio = convex hull area / processed image area.
+- Normalized bbox dimensions and edge distances divide processed-pixel measurements by processed image width or height.
+- Perimeter is measured in processed-image pixels; it is not scale-normalized.
+- Invalid or zero-denominator ratios are blank. Images with no V2 candidate have no selected-candidate features.
+- Boxplots show the selected-candidate distributions; substantial overlap means a feature alone may not distinguish the groups.
+
+CHARTS
+- aspect_ratio_by_group.png
+- solidity_by_group.png
+- extent_by_group.png
+- approx_polygon_vertex_count_by_group.png
+- normalized_boundary_distances_by_group.png
+
+LIMITATIONS
+- This is a descriptive analysis of the current labeled evaluation dataset, not evidence of generalization to unseen PCB images.
+- No classifier is trained, no new thresholds are applied, and no feature is selected as suitable for deployment.

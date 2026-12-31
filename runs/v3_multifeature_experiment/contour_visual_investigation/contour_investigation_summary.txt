@@ -1,0 +1,36 @@
+V2 / V3 SELECTED-CONTOUR VISUAL INVESTIGATION
+
+Prediction source: C:\Users\Admin\Documents\aoi-project\runs\v3_multifeature_experiment\error_analysis\error_analysis.csv
+Feature comparison source: C:\Users\Admin\Documents\aoi-project\runs\advanced_pcb_feature_analysis\selected_candidate_features.csv
+Selected images processed: 38
+
+INTEGRITY
+V2 confusion matrix from prediction source: {'TP': 84, 'FP': 33, 'TN': 16, 'FN': 0}
+Expected V2 confusion matrix: {'TP': 84, 'FP': 33, 'TN': 16, 'FN': 0}
+V3 confusion matrix from prediction source: {'TP': 79, 'FP': 16, 'TN': 33, 'FN': 5}
+Expected V3 confusion matrix: {'TP': 79, 'FP': 16, 'TN': 33, 'FN': 5}
+Preprocessing: max dimension 1200 (INTER_AREA when reducing), BGR-to-gray, GaussianBlur(5x5, sigma=0), Canny(50,150), MORPH_CLOSE with MORPH_RECT(11x11), iterations=2, findContours(RETR_EXTERNAL, CHAIN_APPROX_SIMPLE).
+V2 candidate selection: largest positive-area external contour with area ratio in [0.13, 0.98] and area/bounding-box area >= 0.20.
+Actual validator candidate/bbox/rounded measurements matched: 38/38
+Selected contour measurements matched feature-analysis CSV: 38/38
+Unmatched preprocessing or feature measurements: 0
+
+SELECTED GROUP COUNTS
+Complete PCB rejected by V3: 5 verified (expected 5)
+V2 false positive eliminated by V3: 17 verified (expected 17)
+False positive remaining in V3: 16 verified (expected 16)
+
+SELECTED-CANDIDATE GEOMETRY BY GROUP
+Group | n | mean area ratio | mean solidity | mean extent | mean bbox coverage (%) | mean external contours | mean V2 qualifiers | boxes touching all 4 edges
+Complete PCB rejected by V3 | 5 | 0.3816 | 0.5101 | 0.4722 | 84.96 | 19.40 | 1.20 | 4
+V2 false positive eliminated by V3 | 17 | 0.3161 | 0.4724 | 0.3956 | 81.30 | 21.82 | 1.00 | 6
+False positive remaining in V3 | 16 | 0.6755 | 0.8050 | 0.7133 | 93.53 | 11.25 | 1.00 | 10
+
+VISUAL FINDINGS
+Direct review of the five false-negative source images and their contour overlays: 00020__1024__1648___1648.png is a tight PCB close-up with no visible board perimeter; its selected contour and bbox span the entire frame. PCBA_27.jpg and PCBA_79.jpg show narrow green boards with visible board edges, but the selected contour/bbox also spans the full frame and the closed-edge view does not show a clean isolated outer-board outline. PCBA_527.jpg is a blue board filling nearly the full image; its selected bbox is the full frame amid a highly irregular closed-edge mask. pcb-vision-48.png is different: it shows a long memory-module assembly on a plain background, and the selected contour is an internal narrow box around the visible assembly rather than the image frame. No obvious missing board portion is visible in these five source views.
+Across the false-positive sheets, contour behavior is heterogeneous. At contact-sheet scale, eliminated negatives often have irregular, low-fill selected regions over cropped boards or cluttered/textured scenes. Remaining negatives include more filled, regular grid-like or panel-shaped regions, as well as PCB-like views. Numerically, eliminated negatives average solidity/extent 0.4724/0.3956 versus 0.8050/0.7133 for remaining negatives; six eliminated cases and ten remaining cases still touch all four frame edges. Thus frame contact alone does not explain V3's decisions.
+Hypotheses, not established causes: for PCBA_27.jpg and PCBA_79.jpg, connected closed edges may merge the board outline with white margins/image borders; the overlays are consistent with that possibility but do not prove which pixels caused the connection. For 00020__1024__1648___1648.png and PCBA_527.jpg, the physical board edge is cropped or nearly coincident with the frame, so the image itself offers little separation between board boundary and frame. The memory-module image instead appears to have an isolated candidate around the object; its V3 rejection is consistent with the solidity cutoff being just above its measured solidity, not with an absent V2 contour.
+
+LIMITATIONS
+All visualization panels are resized for display only; processing and measurements use the V2 processed-image coordinate system.
+The V2 production validator and saved V2/V3 experiment results were not modified.
